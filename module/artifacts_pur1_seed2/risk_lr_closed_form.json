@@ -1,0 +1,49 @@
+{
+  "features": [
+    "sigma",
+    "log_sigma",
+    "sigma_rel",
+    "sigma_mean64",
+    "p_anom",
+    "repair",
+    "nu",
+    "d_est",
+    "abs_innov",
+    "abs_innov_net",
+    "sigma_x_nu",
+    "d_est_rel",
+    "w_shrink",
+    "sigma_over_nu"
+  ],
+  "w": [
+    -28.4940485,
+    1.76135084,
+    -0.0523443773,
+    72.7541465,
+    -3.08043446,
+    1.07668519,
+    -7.40612619,
+    4.22973399,
+    -0.827479474,
+    8.47837794,
+    64.0744612,
+    0.416115243,
+    1.954224,
+    -4.56618685
+  ],
+  "b": 8.567287,
+  "theta_safe": 0.587069347,
+  "theta_flag": 0.216482764,
+  "theta_flag_v1_fit": 0.006547705037519336,
+  "theta_safe_v1_fit": 0.010073646670207381,
+  "source": "risk_lr logistic model folded to float64 (9 significant digits)",
+  "seed": 2,
+  "fit_runs": [
+    0,
+    3,
+    5,
+    7
+  ],
+  "n_fit_samples": 109056,
+  "cal_accepted_rate": 0.9499981660798122
+}

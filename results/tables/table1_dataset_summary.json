@@ -1,0 +1,37 @@
+{
+  "n_runs": 39,
+  "n_samples": 200000,
+  "run_len_min": 1723,
+  "run_len_median": 4447.0,
+  "run_len_max": 13355,
+  "channels_eval": [
+    "nfd-1-cps",
+    "nfd-1-cr",
+    "rr-position"
+  ],
+  "channels_all": [
+    "nfd-1-cps",
+    "nfd-1-cr",
+    "rr-position",
+    "ss1-position",
+    "ss2-position"
+  ],
+  "nan_cells": 495,
+  "split_sizes": {
+    "0": {
+      "train": 23,
+      "cal": 8,
+      "test": 8
+    },
+    "1": {
+      "train": 23,
+      "cal": 8,
+      "test": 8
+    },
+    "2": {
+      "train": 23,
+      "cal": 8,
+      "test": 8
+    }
+  }
+}

@@ -1,0 +1,629 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Project id="1" oid_count="280" defaultConfiguration="36">
+	<props>
+		<Prop id="12" name="@STUDIO:PRODUCT">
+			<value>SC</value>
+		</Prop>
+		<Prop id="25" name="@STUDIO:TOOLCONF">
+			<value>Code Generator - Simulator</value>
+			<value>36</value>
+			<value>55</value>
+			<value>118</value>
+			<value>159</value>
+			<value>196</value>
+			<value>267</value>
+		</Prop>
+		<Prop id="37" name="@GENERATOR:CONST">
+			<value>true</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="38" name="@GENERATOR:BITWISE">
+			<value>true</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="39" name="@GENERATOR:NO_COPY_MEM">
+			<value>true</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="40" name="@GENERATOR:SPLIT">
+			<value>true</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="42" name="@GENERATOR:KEEP_NAMED_VARS">
+			<value>true</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="43" name="@GENERATOR:LOC_CTX">
+			<value>true</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="44" name="@SIMULATOR:DEBUG">
+			<value>true</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="45" name="@SIMULATOR:INST">
+			<value>true</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="46" name="@GENERATOR:GENERATOR">
+			<value>C QUAL661</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="49" name="@REPORTER:RotateLandscape">
+			<value>true</value>
+			<configuration>47</configuration>
+		</Prop>
+		<Prop id="50" name="@STUDIO:TOOLCONF">
+			<value>Reporter</value>
+			<value>47</value>
+			<value>51</value>
+			<value>247</value>
+		</Prop>
+		<Prop id="52" name="@REPORTER:FORMAT">
+			<value>rtf</value>
+			<configuration>51</configuration>
+		</Prop>
+		<Prop id="53" name="@REPORTER:SCRIPT">
+			<value>Reporter/ScadeReport.tcl</value>
+			<configuration>51</configuration>
+		</Prop>
+		<Prop id="54" name="@REPORTER:RotateLandscape">
+			<value>true</value>
+			<configuration>51</configuration>
+		</Prop>
+		<Prop id="56" name="@STUDIO:TOOLCONF">
+			<value>Instrumenter</value>
+			<value>55</value>
+		</Prop>
+		<Prop id="57" name="@GENERATOR:CONST">
+			<value>true</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="58" name="@GENERATOR:BITWISE">
+			<value>true</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="59" name="@GENERATOR:NO_COPY_MEM">
+			<value>true</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="60" name="@GENERATOR:SPLIT">
+			<value>true</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="61" name="@GENERATOR:TARGET_DIR">
+			<value>$(Configuration)</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="62" name="@GENERATOR:OPTS2L">
+			<value>true</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="63" name="@GENERATOR:OPT_IO">
+			<value>true</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="64" name="@GENERATOR:NOASSERT">
+			<value>true</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="65" name="@GENERATOR:GENERATOR">
+			<value>C QUAL661</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="66" name="@GENERATOR:INDENT">
+			<value>false</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="69" name="@SCADE:SEMFILE">
+			<value>AIFilter.err</value>
+		</Prop>
+		<Prop id="70" name="@SCADE:NOTEFILE">
+			<value>$(SCADE)/lib/DefaultAty.aty</value>
+		</Prop>
+		<Prop id="156" name="@SCADE:DEFAULTFILE">
+			<value>AIFilter.scade</value>
+		</Prop>
+		<Prop id="73" name="@SCADE:VERIFYTYPE">
+			<value>0</value>
+		</Prop>
+		<Prop id="74" name="@SCADE:SAVEVERSION">
+			<value>SCADE65</value>
+		</Prop>
+		<Prop id="75" name="@SCADE:SAVENOTESASCOMMENTS">
+			<value>t</value>
+		</Prop>
+		<Prop id="76" name="@STUDIO:TITLE">
+			<value>&lt;title&gt;</value>
+		</Prop>
+		<Prop id="77" name="@STUDIO:SUBTITLE">
+			<value>&lt;subtitle&gt;</value>
+		</Prop>
+		<Prop id="78" name="@STUDIO:DESCRIPTION">
+			<value>&lt;description&gt;</value>
+		</Prop>
+		<Prop id="79" name="@STUDIO:AUTHORS">
+			<value>&lt;authors&gt;</value>
+		</Prop>
+		<Prop id="80" name="@STUDIO:COMPAGNY">
+			<value>&lt;company&gt;</value>
+		</Prop>
+		<Prop id="81" name="@STUDIO:DATE">
+			<value>&lt;date&gt;</value>
+		</Prop>
+		<Prop id="82" name="@STUDIO:INDEX">
+			<value>&lt;index&gt;</value>
+		</Prop>
+		<Prop id="83" name="@STUDIO:REFERENCE">
+			<value>&lt;reference&gt;</value>
+		</Prop>
+		<Prop id="112" name="@SCADE:CHECKED">
+			<value>false</value>
+		</Prop>
+		<Prop id="119" name="@GENERATOR:CHECK_MODE">
+			<value>-1</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="120" name="@GENERATOR:CHECK_MODE">
+			<value>-1</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="122" name="@GENERATOR:GENERATOR">
+			<value>C QUAL661</value>
+			<configuration>118</configuration>
+		</Prop>
+		<Prop id="123" name="@GENERATOR:CHECK_MODE">
+			<value>-1</value>
+			<configuration>118</configuration>
+		</Prop>
+		<Prop id="127" name="@GENERATOR:ROOTNODE">
+			<value>AIFilter::AIFilter</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="128" name="@GENERATOR:ROOTNODE">
+			<value>AIFilter::AIFilter</value>
+			<configuration>118</configuration>
+		</Prop>
+		<Prop id="139" name="@STUDIO:TOOLCONF">
+			<value>Design Verifier</value>
+			<value>36</value>
+			<value>47</value>
+			<value>51</value>
+			<value>55</value>
+			<value>118</value>
+			<value>159</value>
+			<value>196</value>
+			<value>247</value>
+			<value>267</value>
+		</Prop>
+		<Prop id="140" name="@STUDIO:TOOLCONF">
+			<value>Checker</value>
+			<value>36</value>
+			<value>47</value>
+			<value>51</value>
+			<value>55</value>
+			<value>118</value>
+			<value>159</value>
+			<value>196</value>
+			<value>247</value>
+			<value>267</value>
+		</Prop>
+		<Prop id="141" name="@GENERATOR:TARGET_DIR">
+			<value>$(Configuration)</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="142" name="@GENERATOR:PROBES">
+			<value>true</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="143" name="@GENERATOR:DEBUG">
+			<value>true</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="144" name="@GENERATOR:OPTLEVEL">
+			<value>1</value>
+			<configuration>118</configuration>
+		</Prop>
+		<Prop id="145" name="@GENERATOR:TARGET_DIR">
+			<value>$(Configuration)</value>
+			<configuration>118</configuration>
+		</Prop>
+		<Prop id="146" name="@GENERATOR:ROOTNODE">
+			<value>AIFilter::AIFilter</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="147" name="@GENERATOR:OPTLEVEL">
+			<value>1</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="148" name="@GENERATOR:PROBES">
+			<value>true</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="151" name="@SCADE:NEWVARIABLESYMBOLS">
+			<value>true</value>
+		</Prop>
+		<Prop id="152" name="@STUDIO:TOOLCONF">
+			<value>Code Generator</value>
+			<value>36</value>
+			<value>55</value>
+			<value>118</value>
+			<value>159</value>
+			<value>196</value>
+		</Prop>
+		<Prop id="153" name="@STUDIO:TOOLCONF">
+			<value>Timing and Stack Verifiers</value>
+			<value>159</value>
+		</Prop>
+		<Prop id="154" name="@STUDIO:TOOLCONF">
+			<value>DiffAnalyzer</value>
+			<value>36</value>
+			<value>47</value>
+			<value>51</value>
+			<value>55</value>
+			<value>118</value>
+			<value>159</value>
+			<value>196</value>
+			<value>247</value>
+			<value>267</value>
+		</Prop>
+		<Prop id="155" name="@GENERATOR:ENABLE_EXTENSIONS">
+			<value>false</value>
+			<configuration>118</configuration>
+		</Prop>
+		<Prop id="157" name="@SIMULATOR:CPU_TYPE">
+			<value>win64</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="158" name="@GENERATOR:TARGET_ADAPTOR">
+			<value></value>
+			<configuration>118</configuration>
+		</Prop>
+		<Prop id="162" name="@GENERATOR:TARGET_DIR">
+			<value>$(Configuration)</value>
+			<configuration>159</configuration>
+		</Prop>
+		<Prop id="163" name="@GENERATOR:OPTLEVEL">
+			<value>1</value>
+			<configuration>159</configuration>
+		</Prop>
+		<Prop id="164" name="@GENERATOR:ROOTNODE">
+			<value>AIFilter::AIFilter</value>
+			<configuration>159</configuration>
+		</Prop>
+		<Prop id="165" name="@GENERATOR:CHECK_MODE">
+			<value>-1</value>
+			<configuration>159</configuration>
+		</Prop>
+		<Prop id="166" name="@GENERATOR:GENERATOR">
+			<value>C QUAL661</value>
+			<configuration>159</configuration>
+		</Prop>
+		<Prop id="167" name="@aiT:UNIT">
+			<value>MHz</value>
+			<configuration>159</configuration>
+		</Prop>
+		<Prop id="168" name="@aiT:BASIC_CLOCK">
+			<value>40</value>
+			<configuration>159</configuration>
+		</Prop>
+		<Prop id="172" name="@aiT:VERSION">
+			<value>94038</value>
+			<configuration>159</configuration>
+		</Prop>
+		<Prop id="173" name="@aiT:CPU">
+			<value>mpc603e</value>
+			<configuration>159</configuration>
+		</Prop>
+		<Prop id="177" name="@aiT:DEFAULT_UNROLL">
+			<value>3</value>
+			<configuration>159</configuration>
+		</Prop>
+		<Prop id="178" name="@aiT:MAX_UNROLL">
+			<value>3</value>
+			<configuration>159</configuration>
+		</Prop>
+		<Prop id="183" name="@SIMULATOR:CPU_TYPE">
+			<value>win64</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="185" name="@GNU C:ADD_COMP_OPTIONS">
+			<value>-O2 -pedantic</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="186" name="@GNU C:ADD_COMP_OPTIONS">
+			<value>-O2 -pedantic</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="187" name="@MPC GNU C:ADD_COMP_OPTIONS">
+			<value>-O2 -pedantic</value>
+			<configuration>159</configuration>
+		</Prop>
+		<Prop id="188" name="@GENERATOR:EXPAND_MODE">
+			<value>2</value>
+			<configuration>118</configuration>
+		</Prop>
+		<Prop id="189" name="@GENERATOR:EXPAND_MODE">
+			<value>2</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="190" name="@GENERATOR:EXPAND_MODE">
+			<value>2</value>
+			<configuration>159</configuration>
+		</Prop>
+		<Prop id="193" name="@GENERATOR:TARGET_ADAPTOR">
+			<value>T&amp;S Optimizer</value>
+			<configuration>159</configuration>
+		</Prop>
+		<Prop id="199" name="@GENERATOR:DEBUG">
+			<value>true</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="200" name="@GENERATOR:PROBES">
+			<value>true</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="201" name="@GENERATOR:TARGET_DIR">
+			<value>$(Configuration)</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="202" name="@GENERATOR:ROOTNODE">
+			<value>AIFilter::AIFilter</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="203" name="@GENERATOR:CHECK_MODE">
+			<value>-1</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="204" name="@GENERATOR:GENERATOR">
+			<value>C QUAL661</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="205" name="@SIMULATOR:INST">
+			<value>true</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="206" name="@SIMULATOR:DEBUG">
+			<value>true</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="207" name="@GENERATOR:LOC_CTX">
+			<value>true</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="208" name="@GENERATOR:KEEP_NAMED_VARS">
+			<value>true</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="209" name="@GENERATOR:SPLIT">
+			<value>true</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="210" name="@GENERATOR:NO_COPY_MEM">
+			<value>true</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="211" name="@GENERATOR:BITWISE">
+			<value>true</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="212" name="@GENERATOR:CONST">
+			<value>true</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="214" name="@GENERATOR:DISPLAY_ASYNC_PANELS">
+			<value>GraphicalPanel.rgfx</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="215" name="@GENERATOR:EXPAND_MODE">
+			<value>2</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="216" name="@GENERATOR:DISPLAY_DISABLED_PANELS">
+			<value>GraphicalPanel.rgfx</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="217" name="@GENERATOR:DISPLAY_DISABLED_PANELS">
+			<value>GraphicalPanel.rgfx</value>
+			<configuration>55</configuration>
+		</Prop>
+		<Prop id="218" name="@STUDIO:TOOLCONF">
+			<value>Dashboard</value>
+			<value>36</value>
+			<value>47</value>
+			<value>51</value>
+			<value>55</value>
+			<value>118</value>
+			<value>159</value>
+			<value>196</value>
+			<value>247</value>
+			<value>267</value>
+		</Prop>
+		<Prop id="230" name="@STUDIO:TOOLCONF">
+			<value>Timing and Stack Tools</value>
+			<value>36</value>
+			<value>47</value>
+			<value>51</value>
+			<value>55</value>
+			<value>118</value>
+			<value>159</value>
+			<value>196</value>
+			<value>247</value>
+			<value>267</value>
+		</Prop>
+		<Prop id="231" name="@REPORTER:DisplayKCGPragma">
+			<value>true</value>
+			<configuration>47</configuration>
+		</Prop>
+		<Prop id="232" name="@REPORTER:DisplayKCGPragma">
+			<value>true</value>
+			<configuration>51</configuration>
+		</Prop>
+		<Prop id="239" name="@STUDIO:TOOLCONF">
+			<value>Timing and Stack Analysis Tools</value>
+			<value>159</value>
+		</Prop>
+		<Prop id="244" name="@GENERATOR:OBSERVE_MODE">
+			<value>4</value>
+			<configuration>159</configuration>
+		</Prop>
+		<Prop id="245" name="@SIMULATOR:CPU_TYPE">
+			<value>e300</value>
+			<configuration>159</configuration>
+		</Prop>
+		<Prop id="246" name="@GENERATOR:OBSERVE_MODE">
+			<value>4</value>
+			<configuration>118</configuration>
+		</Prop>
+		<Prop id="248" name="@REPORTER:DisplayKCGPragma">
+			<value>true</value>
+			<configuration>247</configuration>
+		</Prop>
+		<Prop id="249" name="@REPORTER:RotateLandscape">
+			<value>true</value>
+			<configuration>247</configuration>
+		</Prop>
+		<Prop id="250" name="@REPORTER:SCRIPT">
+			<value>Reporter\ScadeQualifiedReport.tcl</value>
+			<configuration>247</configuration>
+		</Prop>
+		<Prop id="251" name="@REPORTER:FORMAT">
+			<value>rtf</value>
+			<configuration>247</configuration>
+		</Prop>
+		<Prop id="252" name="@REPORTER:DOCUMENT">
+			<value>AIFilter.rtf</value>
+			<configuration>247</configuration>
+		</Prop>
+		<Prop id="253" name="@REPORTER:DisplayCalledAndCalling">
+			<value>true</value>
+			<configuration>247</configuration>
+		</Prop>
+		<Prop id="254" name="@REPORTER:AllowRowToBreak">
+			<value>true</value>
+			<configuration>247</configuration>
+		</Prop>
+		<Prop id="255" name="@REPORTER:cstDisplayType">
+			<value>Flat</value>
+			<configuration>247</configuration>
+		</Prop>
+		<Prop id="256" name="@STUDIO:TOOLCONF">
+			<value>System Checker</value>
+			<value>36</value>
+			<value>47</value>
+			<value>51</value>
+			<value>55</value>
+			<value>118</value>
+			<value>159</value>
+			<value>196</value>
+			<value>247</value>
+			<value>267</value>
+		</Prop>
+		<Prop id="257" name="@STUDIO:TOOLCONF">
+			<value>Synchronization</value>
+			<value>36</value>
+			<value>47</value>
+			<value>51</value>
+			<value>55</value>
+			<value>118</value>
+			<value>159</value>
+			<value>196</value>
+			<value>247</value>
+			<value>267</value>
+		</Prop>
+		<Prop id="259" name="@GENERATOR:DISPLAY_ENABLED_PANELS">
+			<value>GraphicalPanel.rgfx,SCADE Suite Co-simulation</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="262" name="@SIMULATOR:CPU_TYPE">
+			<value>win64</value>
+			<configuration>196</configuration>
+		</Prop>
+		<Prop id="263" name="@GNU Cwin64:ADD_COMP_OPTIONS">
+			<value>-O2 -pedantic</value>
+			<configuration>36</configuration>
+		</Prop>
+		<Prop id="264" name="@SIMULATOR:CPU_TYPE">
+			<value>win64</value>
+			<configuration>118</configuration>
+		</Prop>
+		<Prop id="265" name="@STUDIO:TOOLCONF">
+			<value>Metrics and Rules Checker</value>
+			<value>267</value>
+		</Prop>
+		<Prop id="266" name="@STUDIO:TOOLCONF">
+			<value>Import/Export</value>
+			<value>36</value>
+			<value>47</value>
+			<value>51</value>
+			<value>55</value>
+			<value>118</value>
+			<value>159</value>
+			<value>196</value>
+			<value>247</value>
+			<value>267</value>
+		</Prop>
+		<Prop id="268" name="@SIMULATOR:CPU_TYPE">
+			<value>win64</value>
+			<configuration>267</configuration>
+		</Prop>
+		<Prop id="269" name="@GENERATOR:OBSERVE_MODE">
+			<value>4</value>
+			<configuration>267</configuration>
+		</Prop>
+		<Prop id="270" name="@GENERATOR:EXPAND_MODE">
+			<value>2</value>
+			<configuration>267</configuration>
+		</Prop>
+		<Prop id="271" name="@GENERATOR:TARGET_ADAPTOR">
+			<value></value>
+			<configuration>267</configuration>
+		</Prop>
+		<Prop id="272" name="@GENERATOR:ENABLE_EXTENSIONS">
+			<value>false</value>
+			<configuration>267</configuration>
+		</Prop>
+		<Prop id="273" name="@GENERATOR:TARGET_DIR">
+			<value>$(Configuration)</value>
+			<configuration>267</configuration>
+		</Prop>
+		<Prop id="274" name="@GENERATOR:OPTLEVEL">
+			<value>1</value>
+			<configuration>267</configuration>
+		</Prop>
+		<Prop id="275" name="@GENERATOR:ROOTNODE">
+			<value>AIFilter::AIFilter</value>
+			<configuration>267</configuration>
+		</Prop>
+		<Prop id="276" name="@GENERATOR:CHECK_MODE">
+			<value>-1</value>
+			<configuration>267</configuration>
+		</Prop>
+		<Prop id="277" name="@GENERATOR:GENERATOR">
+			<value>C QUAL661</value>
+			<configuration>267</configuration>
+		</Prop>
+		<Prop id="278" name="@METRICS_RULES:SELECTED_ROOTS">
+			<value>ABC_N</value>
+			<configuration>267</configuration>
+		</Prop>
+		<Prop id="279" name="@METRICS_RULES:USER_DEF_FILES">
+			<value>$(SCADE)/scripts/MetricRule/DefaultMetrics.py</value>
+			<value>$(SCADE)/scripts/MetricRule/DefaultRules.py</value>
+		</Prop>
+		<Prop id="280" name="@METRICS_RULES:RULES_PARAM">
+			<value>SCADE_R001,Coverage</value>
+			<configuration>267</configuration>
+		</Prop>
+	</props>
+	<roots>
+		<Folder id="13" extensions="scade;xscade" name="Model Files">
+			<elements>
+				<FileRef id="115" persistAs="AIFilter.scade"/>
+			</elements>
+		</Folder>
+	</roots>
+	<configurations>
+		<Configuration id="36" name="Simulation"/>
+	</configurations>
+</Project>

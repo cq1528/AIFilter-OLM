@@ -1,0 +1,673 @@
+seed,run,type,channel,cond,setpoint,method,t_ref_s,missed,delay_s,premature
+0,5,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,Raw,79.60000000000001,0,0.0,0
+0,5,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,EMA(0.12),79.60000000000001,0,0.8,0
+0,5,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,Butterworth(0.5Hz),79.60000000000001,0,0.5,0
+0,5,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,Kalman-CV,79.60000000000001,0,0.0,0
+0,5,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,Kalman-Huber,79.60000000000001,0,0.0,0
+0,5,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,AIFilter-ensemble,79.60000000000001,0,-6.5,1
+0,5,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,AIFilter-v2-shrunk,79.60000000000001,0,-3.6,1
+0,5,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,AIFilter-v2-gated,79.60000000000001,0,-3.6,1
+0,5,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,Raw,79.60000000000001,0,-39.800000000000004,1
+0,5,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,EMA(0.12),79.60000000000001,0,-14.100000000000001,1
+0,5,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,Butterworth(0.5Hz),79.60000000000001,0,-23.400000000000002,1
+0,5,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,Kalman-CV,79.60000000000001,0,-24.0,1
+0,5,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,Kalman-Huber,79.60000000000001,0,-24.0,1
+0,5,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,AIFilter-ensemble,79.60000000000001,0,-12.9,1
+0,5,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,AIFilter-v2-shrunk,79.60000000000001,0,-12.9,1
+0,5,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,AIFilter-v2-gated,79.60000000000001,0,-12.9,1
+0,5,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,Raw,79.60000000000001,0,-58.0,1
+0,5,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,EMA(0.12),79.60000000000001,0,-32.7,1
+0,5,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,Butterworth(0.5Hz),79.60000000000001,0,-53.0,1
+0,5,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,Kalman-CV,79.60000000000001,0,-57.900000000000006,1
+0,5,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,Kalman-Huber,79.60000000000001,0,-57.900000000000006,1
+0,5,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,AIFilter-ensemble,79.60000000000001,0,-4.800000000000001,1
+0,5,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,AIFilter-v2-shrunk,79.60000000000001,0,-4.800000000000001,1
+0,5,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,AIFilter-v2-gated,79.60000000000001,0,-4.800000000000001,1
+0,22,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Raw,69.0,0,0.0,0
+0,22,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,EMA(0.12),69.0,0,0.8,0
+0,22,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),69.0,0,0.5,0
+0,22,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-CV,69.0,0,0.0,0
+0,22,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-Huber,69.0,0,0.0,0
+0,22,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-ensemble,69.0,0,0.9,0
+0,22,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,69.0,0,0.8,0
+0,22,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-gated,69.0,0,0.8,0
+0,22,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Raw,69.0,0,1.3,0
+0,22,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,EMA(0.12),69.0,0,0.1,0
+0,22,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),69.0,0,-0.1,0
+0,22,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-CV,69.0,0,-4.800000000000001,1
+0,22,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-Huber,69.0,0,-4.800000000000001,1
+0,22,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-ensemble,69.0,0,-0.1,0
+0,22,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,69.0,0,0.1,0
+0,22,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-gated,69.0,0,0.1,0
+0,22,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Raw,69.0,0,-14.8,1
+0,22,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,EMA(0.12),69.0,0,-10.4,1
+0,22,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),69.0,0,-14.200000000000001,1
+0,22,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-CV,69.0,0,-14.700000000000001,1
+0,22,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-Huber,69.0,0,-14.5,1
+0,22,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-ensemble,69.0,0,-10.0,1
+0,22,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,69.0,0,-9.8,1
+0,22,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-gated,69.0,0,-10.0,1
+0,22,loca_small,pzr_level,C0_natural,稳压器水位低 25%,Raw,43.7,0,0.0,0
+0,22,loca_small,pzr_level,C0_natural,稳压器水位低 25%,EMA(0.12),43.7,0,0.8,0
+0,22,loca_small,pzr_level,C0_natural,稳压器水位低 25%,Butterworth(0.5Hz),43.7,0,0.5,0
+0,22,loca_small,pzr_level,C0_natural,稳压器水位低 25%,Kalman-CV,43.7,0,0.0,0
+0,22,loca_small,pzr_level,C0_natural,稳压器水位低 25%,Kalman-Huber,43.7,0,0.0,0
+0,22,loca_small,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-ensemble,43.7,0,0.4,0
+0,22,loca_small,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-shrunk,43.7,0,0.4,0
+0,22,loca_small,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-gated,43.7,0,0.4,0
+0,22,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,Raw,43.7,0,-0.7000000000000001,0
+0,22,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,EMA(0.12),43.7,0,0.0,0
+0,22,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,Butterworth(0.5Hz),43.7,0,-0.5,0
+0,22,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-CV,43.7,0,-0.7000000000000001,0
+0,22,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-Huber,43.7,0,-0.7000000000000001,0
+0,22,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-ensemble,43.7,0,-0.5,0
+0,22,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-shrunk,43.7,0,-0.5,0
+0,22,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-gated,43.7,0,-0.5,0
+0,22,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,Raw,43.7,0,-2.0,1
+0,22,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,EMA(0.12),43.7,0,3.1,0
+0,22,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,Butterworth(0.5Hz),43.7,0,0.0,0
+0,22,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-CV,43.7,0,-0.30000000000000004,0
+0,22,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-Huber,43.7,0,-0.30000000000000004,0
+0,22,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-ensemble,43.7,0,3.1,0
+0,22,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-shrunk,43.7,0,3.1,0
+0,22,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-gated,43.7,0,3.1,0
+0,26,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Raw,52.0,0,0.0,0
+0,26,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,EMA(0.12),52.0,0,0.7000000000000001,0
+0,26,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),52.0,0,0.4,0
+0,26,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-CV,52.0,0,0.0,0
+0,26,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-Huber,52.0,0,0.0,0
+0,26,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-ensemble,52.0,0,0.8,0
+0,26,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,52.0,0,0.7000000000000001,0
+0,26,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-gated,52.0,0,0.7000000000000001,0
+0,26,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Raw,52.0,0,-1.1,1
+0,26,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,EMA(0.12),52.0,0,-0.9,0
+0,26,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),52.0,0,-1.0,0
+0,26,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-CV,52.0,0,-4.7,1
+0,26,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-Huber,52.0,0,-4.7,1
+0,26,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-ensemble,52.0,0,-0.5,0
+0,26,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,52.0,0,-0.5,0
+0,26,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-gated,52.0,0,-0.5,0
+0,26,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Raw,52.0,0,-10.600000000000001,1
+0,26,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,EMA(0.12),52.0,0,-4.5,1
+0,26,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),52.0,0,-8.4,1
+0,26,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-CV,52.0,0,-11.700000000000001,1
+0,26,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-Huber,52.0,0,-11.700000000000001,1
+0,26,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-ensemble,52.0,0,-4.2,1
+0,26,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,52.0,0,-0.4,0
+0,26,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-gated,52.0,0,-4.2,1
+0,26,loca_large,pzr_level,C0_natural,稳压器水位低 25%,Raw,28.400000000000002,0,0.0,0
+0,26,loca_large,pzr_level,C0_natural,稳压器水位低 25%,EMA(0.12),28.400000000000002,0,0.7000000000000001,0
+0,26,loca_large,pzr_level,C0_natural,稳压器水位低 25%,Butterworth(0.5Hz),28.400000000000002,0,0.4,0
+0,26,loca_large,pzr_level,C0_natural,稳压器水位低 25%,Kalman-CV,28.400000000000002,0,0.0,0
+0,26,loca_large,pzr_level,C0_natural,稳压器水位低 25%,Kalman-Huber,28.400000000000002,0,0.0,0
+0,26,loca_large,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-ensemble,28.400000000000002,0,0.4,0
+0,26,loca_large,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-shrunk,28.400000000000002,0,0.30000000000000004,0
+0,26,loca_large,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-gated,28.400000000000002,0,0.30000000000000004,0
+0,26,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,Raw,28.400000000000002,0,-0.4,0
+0,26,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,EMA(0.12),28.400000000000002,0,0.30000000000000004,0
+0,26,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,Butterworth(0.5Hz),28.400000000000002,0,0.0,0
+0,26,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-CV,28.400000000000002,0,-0.30000000000000004,0
+0,26,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-Huber,28.400000000000002,0,-0.30000000000000004,0
+0,26,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-ensemble,28.400000000000002,0,0.0,0
+0,26,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-shrunk,28.400000000000002,0,0.0,0
+0,26,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-gated,28.400000000000002,0,0.0,0
+0,26,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,Raw,28.400000000000002,0,-3.3000000000000003,1
+0,26,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,EMA(0.12),28.400000000000002,0,-0.30000000000000004,0
+0,26,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,Butterworth(0.5Hz),28.400000000000002,0,-0.4,0
+0,26,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-CV,28.400000000000002,0,-3.2,1
+0,26,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-Huber,28.400000000000002,0,-3.2,1
+0,26,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-ensemble,28.400000000000002,0,-0.30000000000000004,0
+0,26,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-shrunk,28.400000000000002,0,-0.30000000000000004,0
+0,26,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-gated,28.400000000000002,0,-0.30000000000000004,0
+0,32,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,Raw,44.5,0,0.0,0
+0,32,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,EMA(0.12),44.5,0,0.7000000000000001,0
+0,32,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,Butterworth(0.5Hz),44.5,0,0.4,0
+0,32,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,Kalman-CV,44.5,0,-0.1,0
+0,32,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,Kalman-Huber,44.5,0,-0.1,0
+0,32,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,AIFilter-ensemble,44.5,0,0.30000000000000004,0
+0,32,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,AIFilter-v2-shrunk,44.5,0,0.30000000000000004,0
+0,32,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,AIFilter-v2-gated,44.5,0,0.30000000000000004,0
+0,32,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,Raw,44.5,0,0.2,0
+0,32,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,EMA(0.12),44.5,0,0.4,0
+0,32,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,Butterworth(0.5Hz),44.5,0,0.1,0
+0,32,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,Kalman-CV,44.5,0,-0.1,0
+0,32,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,Kalman-Huber,44.5,0,-0.1,0
+0,32,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,AIFilter-ensemble,44.5,0,0.4,0
+0,32,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,AIFilter-v2-shrunk,44.5,0,0.4,0
+0,32,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,AIFilter-v2-gated,44.5,0,0.4,0
+0,32,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,Raw,44.5,0,-4.2,1
+0,32,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,EMA(0.12),44.5,0,-0.6000000000000001,0
+0,32,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,Butterworth(0.5Hz),44.5,0,-3.8000000000000003,1
+0,32,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,Kalman-CV,44.5,0,-4.0,1
+0,32,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,Kalman-Huber,44.5,0,-4.0,1
+0,32,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,AIFilter-ensemble,44.5,0,0.0,0
+0,32,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,AIFilter-v2-shrunk,44.5,0,0.0,0
+0,32,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,AIFilter-v2-gated,44.5,0,0.0,0
+0,37,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Raw,103.4,0,0.0,0
+0,37,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,EMA(0.12),103.4,0,0.7000000000000001,0
+0,37,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),103.4,0,0.4,0
+0,37,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-CV,103.4,0,0.0,0
+0,37,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-Huber,103.4,0,0.0,0
+0,37,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-ensemble,103.4,0,0.8,0
+0,37,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,103.4,0,0.7000000000000001,0
+0,37,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-gated,103.4,0,0.7000000000000001,0
+0,37,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Raw,103.4,0,1.9000000000000001,0
+0,37,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,EMA(0.12),103.4,0,0.0,0
+0,37,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),103.4,0,-1.4000000000000001,1
+0,37,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-CV,103.4,0,-2.1,1
+0,37,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-Huber,103.4,0,-2.1,1
+0,37,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-ensemble,103.4,0,-1.2000000000000002,1
+0,37,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,103.4,0,0.0,0
+0,37,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-gated,103.4,0,0.0,0
+0,37,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Raw,103.4,0,-90.5,1
+0,37,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,EMA(0.12),103.4,0,-5.1000000000000005,1
+0,37,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),103.4,0,-18.400000000000002,1
+0,37,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-CV,103.4,0,-89.30000000000001,1
+0,37,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-Huber,103.4,0,-18.6,1
+0,37,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-ensemble,103.4,0,-5.1000000000000005,1
+0,37,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,103.4,0,-4.800000000000001,1
+0,37,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-gated,103.4,0,-5.1000000000000005,1
+0,37,sgtr,pzr_level,C0_natural,稳压器水位低 25%,Raw,75.0,0,0.0,0
+0,37,sgtr,pzr_level,C0_natural,稳压器水位低 25%,EMA(0.12),75.0,0,0.7000000000000001,0
+0,37,sgtr,pzr_level,C0_natural,稳压器水位低 25%,Butterworth(0.5Hz),75.0,0,0.4,0
+0,37,sgtr,pzr_level,C0_natural,稳压器水位低 25%,Kalman-CV,75.0,0,0.0,0
+0,37,sgtr,pzr_level,C0_natural,稳压器水位低 25%,Kalman-Huber,75.0,0,0.0,0
+0,37,sgtr,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-ensemble,75.0,0,0.4,0
+0,37,sgtr,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-shrunk,75.0,0,0.30000000000000004,0
+0,37,sgtr,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-gated,75.0,0,0.30000000000000004,0
+0,37,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,Raw,75.0,0,0.0,0
+0,37,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,EMA(0.12),75.0,0,0.7000000000000001,0
+0,37,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,Butterworth(0.5Hz),75.0,0,0.5,0
+0,37,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-CV,75.0,0,0.1,0
+0,37,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-Huber,75.0,0,0.1,0
+0,37,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-ensemble,75.0,0,0.5,0
+0,37,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-shrunk,75.0,0,0.5,0
+0,37,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-gated,75.0,0,0.5,0
+0,37,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,Raw,75.0,0,0.2,0
+0,37,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,EMA(0.12),75.0,0,0.4,0
+0,37,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,Butterworth(0.5Hz),75.0,0,-0.1,0
+0,37,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-CV,75.0,0,-11.3,1
+0,37,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-Huber,75.0,0,-11.3,1
+0,37,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-ensemble,75.0,0,0.6000000000000001,0
+0,37,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-shrunk,75.0,0,0.6000000000000001,0
+0,37,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-gated,75.0,0,0.6000000000000001,0
+0,37,sgtr,sg_level,C0_natural,SG 水位高 80%,Raw,95.10000000000001,0,0.0,0
+0,37,sgtr,sg_level,C0_natural,SG 水位高 80%,EMA(0.12),95.10000000000001,0,0.7000000000000001,0
+0,37,sgtr,sg_level,C0_natural,SG 水位高 80%,Butterworth(0.5Hz),95.10000000000001,0,0.5,0
+0,37,sgtr,sg_level,C0_natural,SG 水位高 80%,Kalman-CV,95.10000000000001,0,0.0,0
+0,37,sgtr,sg_level,C0_natural,SG 水位高 80%,Kalman-Huber,95.10000000000001,0,0.0,0
+0,37,sgtr,sg_level,C0_natural,SG 水位高 80%,AIFilter-ensemble,95.10000000000001,0,2.4000000000000004,0
+0,37,sgtr,sg_level,C0_natural,SG 水位高 80%,AIFilter-v2-shrunk,95.10000000000001,0,1.1,0
+0,37,sgtr,sg_level,C0_natural,SG 水位高 80%,AIFilter-v2-gated,95.10000000000001,0,1.1,0
+0,37,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,Raw,95.10000000000001,0,-5.300000000000001,1
+0,37,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,EMA(0.12),95.10000000000001,0,-3.9000000000000004,1
+0,37,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,Butterworth(0.5Hz),95.10000000000001,0,-4.6000000000000005,1
+0,37,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,Kalman-CV,95.10000000000001,0,-5.300000000000001,1
+0,37,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,Kalman-Huber,95.10000000000001,0,-5.300000000000001,1
+0,37,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,AIFilter-ensemble,95.10000000000001,0,-2.8000000000000003,1
+0,37,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,AIFilter-v2-shrunk,95.10000000000001,0,-2.8000000000000003,1
+0,37,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,AIFilter-v2-gated,95.10000000000001,0,-2.8000000000000003,1
+0,37,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,Raw,95.10000000000001,0,-64.2,1
+0,37,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,EMA(0.12),95.10000000000001,0,-15.600000000000001,1
+0,37,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,Butterworth(0.5Hz),95.10000000000001,0,-30.0,1
+0,37,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,Kalman-CV,95.10000000000001,0,-64.10000000000001,1
+0,37,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,Kalman-Huber,95.10000000000001,0,-64.10000000000001,1
+0,37,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,AIFilter-ensemble,95.10000000000001,0,-15.200000000000001,1
+0,37,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,AIFilter-v2-shrunk,95.10000000000001,0,-15.200000000000001,1
+0,37,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,AIFilter-v2-gated,95.10000000000001,0,-15.200000000000001,1
+1,6,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,Raw,72.3,0,0.0,0
+1,6,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,EMA(0.12),72.3,0,0.7000000000000001,0
+1,6,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,Butterworth(0.5Hz),72.3,0,0.4,0
+1,6,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,Kalman-CV,72.3,0,0.0,0
+1,6,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,Kalman-Huber,72.3,0,0.0,0
+1,6,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,AIFilter-ensemble,72.3,0,3.1,0
+1,6,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,AIFilter-v2-shrunk,72.3,0,1.6,0
+1,6,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,AIFilter-v2-gated,72.3,0,1.6,0
+1,6,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,Raw,72.3,0,-18.2,1
+1,6,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,EMA(0.12),72.3,0,-7.9,1
+1,6,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,Butterworth(0.5Hz),72.3,0,-16.1,1
+1,6,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,Kalman-CV,72.3,0,-16.5,1
+1,6,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,Kalman-Huber,72.3,0,-16.5,1
+1,6,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,AIFilter-ensemble,72.3,0,-4.9,1
+1,6,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,AIFilter-v2-shrunk,72.3,0,-4.9,1
+1,6,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,AIFilter-v2-gated,72.3,0,-4.9,1
+1,6,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,Raw,72.3,0,-61.6,1
+1,6,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,EMA(0.12),72.3,0,-61.300000000000004,1
+1,6,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,Butterworth(0.5Hz),72.3,0,-61.2,1
+1,6,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,Kalman-CV,72.3,0,-61.5,1
+1,6,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,Kalman-Huber,72.3,0,-61.400000000000006,1
+1,6,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,AIFilter-ensemble,72.3,0,-60.400000000000006,1
+1,6,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,AIFilter-v2-shrunk,72.3,0,-60.400000000000006,1
+1,6,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,AIFilter-v2-gated,72.3,0,-60.400000000000006,1
+1,24,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Raw,65.0,0,0.0,0
+1,24,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,EMA(0.12),65.0,0,0.8,0
+1,24,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),65.0,0,0.5,0
+1,24,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-CV,65.0,0,0.0,0
+1,24,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-Huber,65.0,0,0.0,0
+1,24,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-ensemble,65.0,0,2.2,0
+1,24,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,65.0,0,1.4000000000000001,0
+1,24,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-gated,65.0,0,1.4000000000000001,0
+1,24,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Raw,65.0,0,-0.7000000000000001,0
+1,24,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,EMA(0.12),65.0,0,-0.4,0
+1,24,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),65.0,0,-0.5,0
+1,24,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-CV,65.0,0,-1.1,1
+1,24,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-Huber,65.0,0,-1.1,1
+1,24,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-ensemble,65.0,0,1.4000000000000001,0
+1,24,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,65.0,0,1.4000000000000001,0
+1,24,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-gated,65.0,0,1.4000000000000001,0
+1,24,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Raw,65.0,0,-12.3,1
+1,24,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,EMA(0.12),65.0,0,-1.2000000000000002,1
+1,24,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),65.0,0,-11.9,1
+1,24,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-CV,65.0,0,-13.600000000000001,1
+1,24,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-Huber,65.0,0,-13.600000000000001,1
+1,24,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-ensemble,65.0,0,-0.8,0
+1,24,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,65.0,0,-0.5,0
+1,24,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-gated,65.0,0,-0.5,0
+1,24,loca_small,pzr_level,C0_natural,稳压器水位低 25%,Raw,39.1,0,0.0,0
+1,24,loca_small,pzr_level,C0_natural,稳压器水位低 25%,EMA(0.12),39.1,0,0.8,0
+1,24,loca_small,pzr_level,C0_natural,稳压器水位低 25%,Butterworth(0.5Hz),39.1,0,0.5,0
+1,24,loca_small,pzr_level,C0_natural,稳压器水位低 25%,Kalman-CV,39.1,0,0.0,0
+1,24,loca_small,pzr_level,C0_natural,稳压器水位低 25%,Kalman-Huber,39.1,0,0.0,0
+1,24,loca_small,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-ensemble,39.1,0,0.6000000000000001,0
+1,24,loca_small,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-shrunk,39.1,0,0.4,0
+1,24,loca_small,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-gated,39.1,0,0.4,0
+1,24,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,Raw,39.1,0,1.3,0
+1,24,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,EMA(0.12),39.1,0,1.3,0
+1,24,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,Butterworth(0.5Hz),39.1,0,0.8,0
+1,24,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-CV,39.1,0,0.4,0
+1,24,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-Huber,39.1,0,0.4,0
+1,24,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-ensemble,39.1,0,1.3,0
+1,24,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-shrunk,39.1,0,1.3,0
+1,24,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-gated,39.1,0,1.3,0
+1,24,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,Raw,39.1,0,-1.1,1
+1,24,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,EMA(0.12),39.1,0,-0.5,0
+1,24,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,Butterworth(0.5Hz),39.1,0,-1.9000000000000001,1
+1,24,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-CV,39.1,0,-2.3000000000000003,1
+1,24,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-Huber,39.1,0,-2.3000000000000003,1
+1,24,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-ensemble,39.1,0,-0.6000000000000001,0
+1,24,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-shrunk,39.1,0,-0.6000000000000001,0
+1,24,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-gated,39.1,0,-0.6000000000000001,0
+1,28,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Raw,58.1,0,0.0,0
+1,28,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,EMA(0.12),58.1,0,0.7000000000000001,0
+1,28,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),58.1,0,0.4,0
+1,28,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-CV,58.1,0,0.0,0
+1,28,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-Huber,58.1,0,0.0,0
+1,28,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-ensemble,58.1,0,2.1,0
+1,28,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,58.1,0,1.4000000000000001,0
+1,28,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-gated,58.1,0,1.4000000000000001,0
+1,28,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Raw,58.1,0,-4.4,1
+1,28,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,EMA(0.12),58.1,0,-0.5,0
+1,28,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),58.1,0,-1.9000000000000001,1
+1,28,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-CV,58.1,0,-2.1,1
+1,28,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-Huber,58.1,0,-2.1,1
+1,28,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-ensemble,58.1,0,2.0,0
+1,28,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,58.1,0,1.9000000000000001,0
+1,28,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-gated,58.1,0,1.9000000000000001,0
+1,28,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Raw,58.1,0,-11.100000000000001,1
+1,28,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,EMA(0.12),58.1,0,-8.1,1
+1,28,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),58.1,0,-7.9,1
+1,28,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-CV,58.1,0,-10.5,1
+1,28,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-Huber,58.1,0,-10.5,1
+1,28,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-ensemble,58.1,0,-5.300000000000001,1
+1,28,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,58.1,0,-5.4,1
+1,28,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-gated,58.1,0,-5.300000000000001,1
+1,28,loca_large,pzr_level,C0_natural,稳压器水位低 25%,Raw,34.2,0,0.0,0
+1,28,loca_large,pzr_level,C0_natural,稳压器水位低 25%,EMA(0.12),34.2,0,0.7000000000000001,0
+1,28,loca_large,pzr_level,C0_natural,稳压器水位低 25%,Butterworth(0.5Hz),34.2,0,0.4,0
+1,28,loca_large,pzr_level,C0_natural,稳压器水位低 25%,Kalman-CV,34.2,0,0.0,0
+1,28,loca_large,pzr_level,C0_natural,稳压器水位低 25%,Kalman-Huber,34.2,0,0.0,0
+1,28,loca_large,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-ensemble,34.2,0,0.6000000000000001,0
+1,28,loca_large,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-shrunk,34.2,0,0.5,0
+1,28,loca_large,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-gated,34.2,0,0.5,0
+1,28,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,Raw,34.2,0,-0.1,0
+1,28,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,EMA(0.12),34.2,0,0.30000000000000004,0
+1,28,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,Butterworth(0.5Hz),34.2,0,0.1,0
+1,28,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-CV,34.2,0,-0.6000000000000001,0
+1,28,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-Huber,34.2,0,-0.6000000000000001,0
+1,28,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-ensemble,34.2,0,0.1,0
+1,28,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-shrunk,34.2,0,0.1,0
+1,28,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-gated,34.2,0,0.1,0
+1,28,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,Raw,34.2,0,3.0,0
+1,28,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,EMA(0.12),34.2,0,3.2,0
+1,28,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,Butterworth(0.5Hz),34.2,0,3.3000000000000003,0
+1,28,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-CV,34.2,0,-0.7000000000000001,0
+1,28,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-Huber,34.2,0,-0.7000000000000001,0
+1,28,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-ensemble,34.2,0,3.3000000000000003,0
+1,28,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-shrunk,34.2,0,3.3000000000000003,0
+1,28,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-gated,34.2,0,3.3000000000000003,0
+1,31,loss_feedwater,tavg,C0_natural,Tavg 高 315°C,Raw,44.0,0,0.0,0
+1,31,loss_feedwater,tavg,C0_natural,Tavg 高 315°C,EMA(0.12),44.0,0,0.7000000000000001,0
+1,31,loss_feedwater,tavg,C0_natural,Tavg 高 315°C,Butterworth(0.5Hz),44.0,0,0.5,0
+1,31,loss_feedwater,tavg,C0_natural,Tavg 高 315°C,Kalman-CV,44.0,0,0.0,0
+1,31,loss_feedwater,tavg,C0_natural,Tavg 高 315°C,Kalman-Huber,44.0,0,0.0,0
+1,31,loss_feedwater,tavg,C0_natural,Tavg 高 315°C,AIFilter-ensemble,44.0,0,1.3,0
+1,31,loss_feedwater,tavg,C0_natural,Tavg 高 315°C,AIFilter-v2-shrunk,44.0,0,0.9,0
+1,31,loss_feedwater,tavg,C0_natural,Tavg 高 315°C,AIFilter-v2-gated,44.0,0,0.9,0
+1,31,loss_feedwater,tavg,C2_white_0.03,Tavg 高 315°C,Raw,44.0,0,0.4,0
+1,31,loss_feedwater,tavg,C2_white_0.03,Tavg 高 315°C,EMA(0.12),44.0,0,0.6000000000000001,0
+1,31,loss_feedwater,tavg,C2_white_0.03,Tavg 高 315°C,Butterworth(0.5Hz),44.0,0,0.5,0
+1,31,loss_feedwater,tavg,C2_white_0.03,Tavg 高 315°C,Kalman-CV,44.0,0,0.2,0
+1,31,loss_feedwater,tavg,C2_white_0.03,Tavg 高 315°C,Kalman-Huber,44.0,0,0.2,0
+1,31,loss_feedwater,tavg,C2_white_0.03,Tavg 高 315°C,AIFilter-ensemble,44.0,0,1.0,0
+1,31,loss_feedwater,tavg,C2_white_0.03,Tavg 高 315°C,AIFilter-v2-shrunk,44.0,0,1.0,0
+1,31,loss_feedwater,tavg,C2_white_0.03,Tavg 高 315°C,AIFilter-v2-gated,44.0,0,1.0,0
+1,31,loss_feedwater,tavg,C7_composite_severe,Tavg 高 315°C,Raw,44.0,0,-3.9000000000000004,1
+1,31,loss_feedwater,tavg,C7_composite_severe,Tavg 高 315°C,EMA(0.12),44.0,0,0.5,0
+1,31,loss_feedwater,tavg,C7_composite_severe,Tavg 高 315°C,Butterworth(0.5Hz),44.0,0,0.5,0
+1,31,loss_feedwater,tavg,C7_composite_severe,Tavg 高 315°C,Kalman-CV,44.0,0,-3.8000000000000003,1
+1,31,loss_feedwater,tavg,C7_composite_severe,Tavg 高 315°C,Kalman-Huber,44.0,0,-3.8000000000000003,1
+1,31,loss_feedwater,tavg,C7_composite_severe,Tavg 高 315°C,AIFilter-ensemble,44.0,0,1.2000000000000002,0
+1,31,loss_feedwater,tavg,C7_composite_severe,Tavg 高 315°C,AIFilter-v2-shrunk,44.0,0,1.1,0
+1,31,loss_feedwater,tavg,C7_composite_severe,Tavg 高 315°C,AIFilter-v2-gated,44.0,0,1.2000000000000002,0
+1,31,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,Raw,38.0,0,0.0,0
+1,31,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,EMA(0.12),38.0,0,0.7000000000000001,0
+1,31,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,Butterworth(0.5Hz),38.0,0,0.4,0
+1,31,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,Kalman-CV,38.0,0,-0.1,0
+1,31,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,Kalman-Huber,38.0,0,-0.1,0
+1,31,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,AIFilter-ensemble,38.0,0,0.5,0
+1,31,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,AIFilter-v2-shrunk,38.0,0,0.4,0
+1,31,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,AIFilter-v2-gated,38.0,0,0.4,0
+1,31,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,Raw,38.0,0,-1.4000000000000001,1
+1,31,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,EMA(0.12),38.0,0,-0.1,0
+1,31,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,Butterworth(0.5Hz),38.0,0,0.0,0
+1,31,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,Kalman-CV,38.0,0,-1.8,1
+1,31,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,Kalman-Huber,38.0,0,-1.8,1
+1,31,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,AIFilter-ensemble,38.0,0,-0.1,0
+1,31,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,AIFilter-v2-shrunk,38.0,0,-0.1,0
+1,31,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,AIFilter-v2-gated,38.0,0,-0.1,0
+1,31,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,Raw,38.0,0,-2.3000000000000003,1
+1,31,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,EMA(0.12),38.0,0,-2.1,1
+1,31,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,Butterworth(0.5Hz),38.0,0,-2.2,1
+1,31,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,Kalman-CV,38.0,0,-2.5,1
+1,31,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,Kalman-Huber,38.0,0,-2.5,1
+1,31,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,AIFilter-ensemble,38.0,0,-2.1,1
+1,31,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,AIFilter-v2-shrunk,38.0,0,-2.1,1
+1,31,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,AIFilter-v2-gated,38.0,0,-2.1,1
+1,38,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Raw,106.5,0,0.0,0
+1,38,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,EMA(0.12),106.5,0,0.7000000000000001,0
+1,38,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),106.5,0,0.4,0
+1,38,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-CV,106.5,0,0.0,0
+1,38,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-Huber,106.5,0,0.0,0
+1,38,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-ensemble,106.5,0,2.2,0
+1,38,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,106.5,0,1.4000000000000001,0
+1,38,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-gated,106.5,0,1.4000000000000001,0
+1,38,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Raw,106.5,0,-2.5,1
+1,38,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,EMA(0.12),106.5,0,-2.9000000000000004,1
+1,38,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),106.5,0,-4.800000000000001,1
+1,38,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-CV,106.5,0,-8.700000000000001,1
+1,38,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-Huber,106.5,0,-8.700000000000001,1
+1,38,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-ensemble,106.5,0,-2.1,1
+1,38,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,106.5,0,-1.9000000000000001,1
+1,38,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-gated,106.5,0,-1.9000000000000001,1
+1,38,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Raw,106.5,0,-13.8,1
+1,38,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,EMA(0.12),106.5,0,-7.1000000000000005,1
+1,38,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),106.5,0,-13.0,1
+1,38,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-CV,106.5,0,-13.4,1
+1,38,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-Huber,106.5,0,-13.4,1
+1,38,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-ensemble,106.5,0,-6.6000000000000005,1
+1,38,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,106.5,0,-6.5,1
+1,38,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-gated,106.5,0,-6.6000000000000005,1
+1,38,sgtr,pzr_level,C0_natural,稳压器水位低 25%,Raw,71.9,0,0.0,0
+1,38,sgtr,pzr_level,C0_natural,稳压器水位低 25%,EMA(0.12),71.9,0,0.7000000000000001,0
+1,38,sgtr,pzr_level,C0_natural,稳压器水位低 25%,Butterworth(0.5Hz),71.9,0,0.4,0
+1,38,sgtr,pzr_level,C0_natural,稳压器水位低 25%,Kalman-CV,71.9,0,0.0,0
+1,38,sgtr,pzr_level,C0_natural,稳压器水位低 25%,Kalman-Huber,71.9,0,0.0,0
+1,38,sgtr,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-ensemble,71.9,0,0.4,0
+1,38,sgtr,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-shrunk,71.9,0,0.30000000000000004,0
+1,38,sgtr,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-gated,71.9,0,0.30000000000000004,0
+1,38,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,Raw,71.9,0,-0.4,0
+1,38,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,EMA(0.12),71.9,0,-0.1,0
+1,38,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,Butterworth(0.5Hz),71.9,0,0.0,0
+1,38,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-CV,71.9,0,-2.3000000000000003,1
+1,38,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-Huber,71.9,0,-2.3000000000000003,1
+1,38,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-ensemble,71.9,0,-0.1,0
+1,38,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-shrunk,71.9,0,-0.1,0
+1,38,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-gated,71.9,0,-0.1,0
+1,38,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,Raw,71.9,0,-21.400000000000002,1
+1,38,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,EMA(0.12),71.9,0,-0.5,0
+1,38,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,Butterworth(0.5Hz),71.9,0,-2.9000000000000004,1
+1,38,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-CV,71.9,0,-21.400000000000002,1
+1,38,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-Huber,71.9,0,-3.2,1
+1,38,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-ensemble,71.9,0,-0.5,0
+1,38,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-shrunk,71.9,0,-0.5,0
+1,38,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-gated,71.9,0,-0.5,0
+1,38,sgtr,sg_level,C0_natural,SG 水位高 80%,Raw,113.9,0,0.0,0
+1,38,sgtr,sg_level,C0_natural,SG 水位高 80%,EMA(0.12),113.9,0,0.7000000000000001,0
+1,38,sgtr,sg_level,C0_natural,SG 水位高 80%,Butterworth(0.5Hz),113.9,0,0.4,0
+1,38,sgtr,sg_level,C0_natural,SG 水位高 80%,Kalman-CV,113.9,0,0.0,0
+1,38,sgtr,sg_level,C0_natural,SG 水位高 80%,Kalman-Huber,113.9,0,0.0,0
+1,38,sgtr,sg_level,C0_natural,SG 水位高 80%,AIFilter-ensemble,113.9,0,5.7,0
+1,38,sgtr,sg_level,C0_natural,SG 水位高 80%,AIFilter-v2-shrunk,113.9,0,1.7000000000000002,0
+1,38,sgtr,sg_level,C0_natural,SG 水位高 80%,AIFilter-v2-gated,113.9,0,1.7000000000000002,0
+1,38,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,Raw,113.9,0,-2.6,1
+1,38,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,EMA(0.12),113.9,0,-1.8,1
+1,38,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,Butterworth(0.5Hz),113.9,0,-8.0,1
+1,38,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,Kalman-CV,113.9,0,-8.200000000000001,1
+1,38,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,Kalman-Huber,113.9,0,-8.200000000000001,1
+1,38,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,AIFilter-ensemble,113.9,0,0.0,0
+1,38,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,AIFilter-v2-shrunk,113.9,0,0.0,0
+1,38,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,AIFilter-v2-gated,113.9,0,0.0,0
+1,38,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,Raw,113.9,0,-54.900000000000006,1
+1,38,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,EMA(0.12),113.9,0,-6.5,1
+1,38,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,Butterworth(0.5Hz),113.9,0,-21.200000000000003,1
+1,38,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,Kalman-CV,113.9,0,-17.3,1
+1,38,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,Kalman-Huber,113.9,0,-17.3,1
+1,38,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,AIFilter-ensemble,113.9,0,-6.1000000000000005,1
+1,38,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,AIFilter-v2-shrunk,113.9,0,-6.2,1
+1,38,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,AIFilter-v2-gated,113.9,0,-6.1000000000000005,1
+2,6,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,Raw,72.3,0,0.0,0
+2,6,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,EMA(0.12),72.3,0,0.7000000000000001,0
+2,6,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,Butterworth(0.5Hz),72.3,0,0.4,0
+2,6,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,Kalman-CV,72.3,0,0.0,0
+2,6,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,Kalman-Huber,72.3,0,0.0,0
+2,6,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,AIFilter-ensemble,72.3,0,-8.200000000000001,1
+2,6,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,AIFilter-v2-shrunk,72.3,0,-2.0,1
+2,6,load_up,pzr_press,C0_natural,稳压器压力高 16.2 MPa,AIFilter-v2-gated,72.3,0,-2.0,1
+2,6,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,Raw,72.3,0,-8.5,1
+2,6,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,EMA(0.12),72.3,0,-8.4,1
+2,6,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,Butterworth(0.5Hz),72.3,0,-8.3,1
+2,6,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,Kalman-CV,72.3,0,-8.5,1
+2,6,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,Kalman-Huber,72.3,0,-8.5,1
+2,6,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,AIFilter-ensemble,72.3,0,-8.5,1
+2,6,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,AIFilter-v2-shrunk,72.3,0,-8.5,1
+2,6,load_up,pzr_press,C2_white_0.03,稳压器压力高 16.2 MPa,AIFilter-v2-gated,72.3,0,-8.5,1
+2,6,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,Raw,72.3,0,-57.400000000000006,1
+2,6,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,EMA(0.12),72.3,0,-57.1,1
+2,6,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,Butterworth(0.5Hz),72.3,0,-57.2,1
+2,6,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,Kalman-CV,72.3,0,-62.5,1
+2,6,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,Kalman-Huber,72.3,0,-62.5,1
+2,6,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,AIFilter-ensemble,72.3,0,13.200000000000001,0
+2,6,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,AIFilter-v2-shrunk,72.3,0,13.200000000000001,0
+2,6,load_up,pzr_press,C7_composite_severe,稳压器压力高 16.2 MPa,AIFilter-v2-gated,72.3,0,13.200000000000001,0
+2,23,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Raw,61.2,0,0.0,0
+2,23,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,EMA(0.12),61.2,0,0.8,0
+2,23,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),61.2,0,0.5,0
+2,23,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-CV,61.2,0,0.0,0
+2,23,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-Huber,61.2,0,0.0,0
+2,23,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-ensemble,61.2,0,0.0,0
+2,23,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,61.2,0,0.0,0
+2,23,loca_small,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-gated,61.2,0,0.0,0
+2,23,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Raw,61.2,0,0.5,0
+2,23,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,EMA(0.12),61.2,0,0.8,0
+2,23,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),61.2,0,-0.2,0
+2,23,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-CV,61.2,0,-0.5,0
+2,23,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-Huber,61.2,0,-0.5,0
+2,23,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-ensemble,61.2,0,-0.4,0
+2,23,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,61.2,0,-0.4,0
+2,23,loca_small,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-gated,61.2,0,-0.4,0
+2,23,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Raw,61.2,0,-19.1,1
+2,23,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,EMA(0.12),61.2,0,3.5,0
+2,23,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),61.2,0,-11.0,1
+2,23,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-CV,61.2,0,-11.4,1
+2,23,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-Huber,61.2,0,-11.4,1
+2,23,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-ensemble,61.2,0,0.0,0
+2,23,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,61.2,0,0.0,0
+2,23,loca_small,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-gated,61.2,0,0.0,0
+2,23,loca_small,pzr_level,C0_natural,稳压器水位低 25%,Raw,36.300000000000004,0,0.0,0
+2,23,loca_small,pzr_level,C0_natural,稳压器水位低 25%,EMA(0.12),36.300000000000004,0,0.8,0
+2,23,loca_small,pzr_level,C0_natural,稳压器水位低 25%,Butterworth(0.5Hz),36.300000000000004,0,0.5,0
+2,23,loca_small,pzr_level,C0_natural,稳压器水位低 25%,Kalman-CV,36.300000000000004,0,0.0,0
+2,23,loca_small,pzr_level,C0_natural,稳压器水位低 25%,Kalman-Huber,36.300000000000004,0,0.0,0
+2,23,loca_small,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-ensemble,36.300000000000004,0,0.2,0
+2,23,loca_small,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-shrunk,36.300000000000004,0,0.2,0
+2,23,loca_small,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-gated,36.300000000000004,0,0.2,0
+2,23,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,Raw,36.300000000000004,0,0.6000000000000001,0
+2,23,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,EMA(0.12),36.300000000000004,0,0.8,0
+2,23,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,Butterworth(0.5Hz),36.300000000000004,0,0.8,0
+2,23,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-CV,36.300000000000004,0,0.7000000000000001,0
+2,23,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-Huber,36.300000000000004,0,0.7000000000000001,0
+2,23,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-ensemble,36.300000000000004,0,0.7000000000000001,0
+2,23,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-shrunk,36.300000000000004,0,0.7000000000000001,0
+2,23,loca_small,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-gated,36.300000000000004,0,0.7000000000000001,0
+2,23,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,Raw,36.300000000000004,0,-1.7000000000000002,1
+2,23,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,EMA(0.12),36.300000000000004,0,-3.0,1
+2,23,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,Butterworth(0.5Hz),36.300000000000004,0,-3.1,1
+2,23,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-CV,36.300000000000004,0,-4.9,1
+2,23,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-Huber,36.300000000000004,0,-3.5,1
+2,23,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-ensemble,36.300000000000004,0,-1.6,1
+2,23,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-shrunk,36.300000000000004,0,-1.6,1
+2,23,loca_small,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-gated,36.300000000000004,0,-1.6,1
+2,28,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Raw,58.1,0,0.0,0
+2,28,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,EMA(0.12),58.1,0,0.7000000000000001,0
+2,28,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),58.1,0,0.4,0
+2,28,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-CV,58.1,0,0.0,0
+2,28,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-Huber,58.1,0,0.0,0
+2,28,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-ensemble,58.1,0,0.0,0
+2,28,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,58.1,0,0.0,0
+2,28,loca_large,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-gated,58.1,0,0.0,0
+2,28,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Raw,58.1,0,-1.5,1
+2,28,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,EMA(0.12),58.1,0,1.0,0
+2,28,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),58.1,0,1.0,0
+2,28,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-CV,58.1,0,-1.4000000000000001,1
+2,28,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-Huber,58.1,0,-1.4000000000000001,1
+2,28,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-ensemble,58.1,0,0.9,0
+2,28,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,58.1,0,0.8,0
+2,28,loca_large,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-gated,58.1,0,0.8,0
+2,28,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Raw,58.1,0,-6.5,1
+2,28,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,EMA(0.12),58.1,0,-7.6000000000000005,1
+2,28,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),58.1,0,-9.1,1
+2,28,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-CV,58.1,0,-9.5,1
+2,28,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-Huber,58.1,0,-9.5,1
+2,28,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-ensemble,58.1,0,-7.6000000000000005,1
+2,28,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,58.1,0,-7.6000000000000005,1
+2,28,loca_large,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-gated,58.1,0,-7.6000000000000005,1
+2,28,loca_large,pzr_level,C0_natural,稳压器水位低 25%,Raw,34.2,0,0.0,0
+2,28,loca_large,pzr_level,C0_natural,稳压器水位低 25%,EMA(0.12),34.2,0,0.7000000000000001,0
+2,28,loca_large,pzr_level,C0_natural,稳压器水位低 25%,Butterworth(0.5Hz),34.2,0,0.4,0
+2,28,loca_large,pzr_level,C0_natural,稳压器水位低 25%,Kalman-CV,34.2,0,0.0,0
+2,28,loca_large,pzr_level,C0_natural,稳压器水位低 25%,Kalman-Huber,34.2,0,0.0,0
+2,28,loca_large,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-ensemble,34.2,0,0.4,0
+2,28,loca_large,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-shrunk,34.2,0,0.30000000000000004,0
+2,28,loca_large,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-gated,34.2,0,0.30000000000000004,0
+2,28,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,Raw,34.2,0,-0.30000000000000004,0
+2,28,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,EMA(0.12),34.2,0,1.0,0
+2,28,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,Butterworth(0.5Hz),34.2,0,0.2,0
+2,28,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-CV,34.2,0,-0.2,0
+2,28,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-Huber,34.2,0,-0.2,0
+2,28,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-ensemble,34.2,0,0.2,0
+2,28,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-shrunk,34.2,0,0.2,0
+2,28,loca_large,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-gated,34.2,0,0.2,0
+2,28,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,Raw,34.2,0,-1.7000000000000002,1
+2,28,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,EMA(0.12),34.2,0,-1.1,1
+2,28,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,Butterworth(0.5Hz),34.2,0,-1.4000000000000001,1
+2,28,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-CV,34.2,0,-1.7000000000000002,1
+2,28,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-Huber,34.2,0,-1.7000000000000002,1
+2,28,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-ensemble,34.2,0,-1.0,0
+2,28,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-shrunk,34.2,0,-1.1,1
+2,28,loca_large,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-gated,34.2,0,-1.0,0
+2,32,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,Raw,44.5,0,0.0,0
+2,32,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,EMA(0.12),44.5,0,0.7000000000000001,0
+2,32,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,Butterworth(0.5Hz),44.5,0,0.4,0
+2,32,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,Kalman-CV,44.5,0,-0.1,0
+2,32,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,Kalman-Huber,44.5,0,-0.1,0
+2,32,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,AIFilter-ensemble,44.5,0,0.0,0
+2,32,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,AIFilter-v2-shrunk,44.5,0,0.0,0
+2,32,loss_feedwater,sg_level,C0_natural,SG 水位低 25%,AIFilter-v2-gated,44.5,0,0.0,0
+2,32,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,Raw,44.5,0,-1.5,1
+2,32,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,EMA(0.12),44.5,0,0.9,0
+2,32,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,Butterworth(0.5Hz),44.5,0,-0.8,0
+2,32,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,Kalman-CV,44.5,0,-1.4000000000000001,1
+2,32,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,Kalman-Huber,44.5,0,-1.4000000000000001,1
+2,32,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,AIFilter-ensemble,44.5,0,0.0,0
+2,32,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,AIFilter-v2-shrunk,44.5,0,0.0,0
+2,32,loss_feedwater,sg_level,C2_white_0.03,SG 水位低 25%,AIFilter-v2-gated,44.5,0,0.0,0
+2,32,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,Raw,44.5,0,-5.0,1
+2,32,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,EMA(0.12),44.5,0,-1.2000000000000002,1
+2,32,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,Butterworth(0.5Hz),44.5,0,-2.4000000000000004,1
+2,32,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,Kalman-CV,44.5,0,-2.8000000000000003,1
+2,32,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,Kalman-Huber,44.5,0,-2.7,1
+2,32,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,AIFilter-ensemble,44.5,0,-0.8,0
+2,32,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,AIFilter-v2-shrunk,44.5,0,-0.8,0
+2,32,loss_feedwater,sg_level,C7_composite_severe,SG 水位低 25%,AIFilter-v2-gated,44.5,0,-0.8,0
+2,39,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Raw,101.80000000000001,0,0.0,0
+2,39,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,EMA(0.12),101.80000000000001,0,0.8,0
+2,39,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),101.80000000000001,0,0.5,0
+2,39,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-CV,101.80000000000001,0,0.0,0
+2,39,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,Kalman-Huber,101.80000000000001,0,0.0,0
+2,39,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-ensemble,101.80000000000001,0,-0.6000000000000001,0
+2,39,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,101.80000000000001,0,-0.5,0
+2,39,sgtr,pzr_press,C0_natural,稳压器压力低 13.0 MPa,AIFilter-v2-gated,101.80000000000001,0,-0.5,0
+2,39,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Raw,101.80000000000001,0,-1.1,1
+2,39,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,EMA(0.12),101.80000000000001,0,1.0,0
+2,39,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),101.80000000000001,0,-3.1,1
+2,39,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-CV,101.80000000000001,0,-7.2,1
+2,39,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,Kalman-Huber,101.80000000000001,0,-7.2,1
+2,39,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-ensemble,101.80000000000001,0,-3.4000000000000004,1
+2,39,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,101.80000000000001,0,-3.4000000000000004,1
+2,39,sgtr,pzr_press,C2_white_0.03,稳压器压力低 13.0 MPa,AIFilter-v2-gated,101.80000000000001,0,-3.4000000000000004,1
+2,39,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Raw,101.80000000000001,0,-60.7,1
+2,39,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,EMA(0.12),101.80000000000001,0,-7.0,1
+2,39,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Butterworth(0.5Hz),101.80000000000001,0,-6.9,1
+2,39,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-CV,101.80000000000001,0,-27.900000000000002,1
+2,39,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,Kalman-Huber,101.80000000000001,0,-17.0,1
+2,39,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-ensemble,101.80000000000001,0,-6.4,1
+2,39,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-shrunk,101.80000000000001,0,-6.4,1
+2,39,sgtr,pzr_press,C7_composite_severe,稳压器压力低 13.0 MPa,AIFilter-v2-gated,101.80000000000001,0,-6.4,1
+2,39,sgtr,pzr_level,C0_natural,稳压器水位低 25%,Raw,68.60000000000001,0,0.0,0
+2,39,sgtr,pzr_level,C0_natural,稳压器水位低 25%,EMA(0.12),68.60000000000001,0,0.8,0
+2,39,sgtr,pzr_level,C0_natural,稳压器水位低 25%,Butterworth(0.5Hz),68.60000000000001,0,0.4,0
+2,39,sgtr,pzr_level,C0_natural,稳压器水位低 25%,Kalman-CV,68.60000000000001,0,0.0,0
+2,39,sgtr,pzr_level,C0_natural,稳压器水位低 25%,Kalman-Huber,68.60000000000001,0,0.0,0
+2,39,sgtr,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-ensemble,68.60000000000001,0,-0.30000000000000004,0
+2,39,sgtr,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-shrunk,68.60000000000001,0,-0.30000000000000004,0
+2,39,sgtr,pzr_level,C0_natural,稳压器水位低 25%,AIFilter-v2-gated,68.60000000000001,0,-0.30000000000000004,0
+2,39,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,Raw,68.60000000000001,0,-2.5,1
+2,39,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,EMA(0.12),68.60000000000001,0,0.4,0
+2,39,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,Butterworth(0.5Hz),68.60000000000001,0,0.2,0
+2,39,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-CV,68.60000000000001,0,-0.8,0
+2,39,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,Kalman-Huber,68.60000000000001,0,-0.8,0
+2,39,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-ensemble,68.60000000000001,0,0.0,0
+2,39,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-shrunk,68.60000000000001,0,0.0,0
+2,39,sgtr,pzr_level,C2_white_0.03,稳压器水位低 25%,AIFilter-v2-gated,68.60000000000001,0,0.0,0
+2,39,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,Raw,68.60000000000001,0,-1.0,0
+2,39,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,EMA(0.12),68.60000000000001,0,1.5,0
+2,39,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,Butterworth(0.5Hz),68.60000000000001,0,0.30000000000000004,0
+2,39,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-CV,68.60000000000001,0,-0.8,0
+2,39,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,Kalman-Huber,68.60000000000001,0,-0.8,0
+2,39,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-ensemble,68.60000000000001,0,0.2,0
+2,39,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-shrunk,68.60000000000001,0,0.5,0
+2,39,sgtr,pzr_level,C7_composite_severe,稳压器水位低 25%,AIFilter-v2-gated,68.60000000000001,0,0.5,0
+2,39,sgtr,sg_level,C0_natural,SG 水位高 80%,Raw,105.7,0,0.0,0
+2,39,sgtr,sg_level,C0_natural,SG 水位高 80%,EMA(0.12),105.7,0,0.7000000000000001,0
+2,39,sgtr,sg_level,C0_natural,SG 水位高 80%,Butterworth(0.5Hz),105.7,0,0.4,0
+2,39,sgtr,sg_level,C0_natural,SG 水位高 80%,Kalman-CV,105.7,0,0.0,0
+2,39,sgtr,sg_level,C0_natural,SG 水位高 80%,Kalman-Huber,105.7,0,0.0,0
+2,39,sgtr,sg_level,C0_natural,SG 水位高 80%,AIFilter-ensemble,105.7,0,1.8,0
+2,39,sgtr,sg_level,C0_natural,SG 水位高 80%,AIFilter-v2-shrunk,105.7,0,1.2000000000000002,0
+2,39,sgtr,sg_level,C0_natural,SG 水位高 80%,AIFilter-v2-gated,105.7,0,1.2000000000000002,0
+2,39,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,Raw,105.7,0,-4.9,1
+2,39,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,EMA(0.12),105.7,0,1.1,0
+2,39,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,Butterworth(0.5Hz),105.7,0,-4.3,1
+2,39,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,Kalman-CV,105.7,0,-4.800000000000001,1
+2,39,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,Kalman-Huber,105.7,0,-4.800000000000001,1
+2,39,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,AIFilter-ensemble,105.7,0,-3.0,1
+2,39,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,AIFilter-v2-shrunk,105.7,0,-2.6,1
+2,39,sgtr,sg_level,C2_white_0.03,SG 水位高 80%,AIFilter-v2-gated,105.7,0,-2.6,1
+2,39,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,Raw,105.7,0,-41.1,1
+2,39,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,EMA(0.12),105.7,0,-23.8,1
+2,39,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,Butterworth(0.5Hz),105.7,0,-25.8,1
+2,39,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,Kalman-CV,105.7,0,-36.9,1
+2,39,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,Kalman-Huber,105.7,0,-36.9,1
+2,39,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,AIFilter-ensemble,105.7,0,-10.100000000000001,1
+2,39,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,AIFilter-v2-shrunk,105.7,0,-10.100000000000001,1
+2,39,sgtr,sg_level,C7_composite_severe,SG 水位高 80%,AIFilter-v2-gated,105.7,0,-10.100000000000001,1

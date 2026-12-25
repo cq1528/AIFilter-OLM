@@ -1,0 +1,25 @@
+{
+  "n_runs": 40,
+  "n_per_type": 5,
+  "n_types": 8,
+  "n_samples_per_run": 1200,
+  "fs_hz": 10.0,
+  "channels": [
+    "power",
+    "tavg",
+    "pzr_press",
+    "pzr_level",
+    "sg_level",
+    "rcs_flow"
+  ],
+  "types": [
+    "steady",
+    "load_up",
+    "load_down",
+    "trip",
+    "loca_small",
+    "loca_large",
+    "loss_feedwater",
+    "sgtr"
+  ]
+}

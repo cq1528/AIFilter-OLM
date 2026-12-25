@@ -1,0 +1,628 @@
+{
+  "seed": 2,
+  "model": "v3 (ensemble + repair + shrinkage + closed-form risk_lr + risk fallback gate)",
+  "calibration": {
+    "theta_shrink": [
+      0.8515182401237626,
+      -0.23338618014189533,
+      0.25355638414848425,
+      0.06065588953074952,
+      -0.5223108494116243,
+      0.31075276653510187,
+      -0.0003579169862584345,
+      0.011945930123294413
+    ],
+    "risk_b": 8.567287,
+    "theta_risk_safe": 0.587069347,
+    "theta_risk_flag": 0.216482764
+  },
+  "n_cases": 16,
+  "n_pass": 16,
+  "overall_pass": true,
+  "max_value_diff": 2.1131881589031565e-07,
+  "max_estimate_diff": 2.1131881589031565e-07,
+  "max_ensemble_diff": 3.5970772638282966e-08,
+  "max_weight_diff": 8.596668095081899e-06,
+  "max_risk_diff": 4.3016909444804075e-06,
+  "max_confidence_diff": 5.642014728191036e-06,
+  "max_uncertainty_diff": 7.158657542270797e-08,
+  "max_anomaly_prob_diff": 4.928434933423875e-08,
+  "weight_strict_violations": 0,
+  "risk_strict_violations": 0,
+  "bool_int_exact_all": true,
+  "elapsed_seconds": 68.3,
+  "cases": [
+    {
+      "tag": "S1",
+      "name": "S1 标称工况",
+      "n": 1800,
+      "sim_seconds": 3.52,
+      "pass": true,
+      "max_abs_diff": {
+        "value": 1.4580927576446356e-09,
+        "estimate": 4.233159267563735e-09,
+        "confidence": 3.970568407396513e-08,
+        "uncertainty": 6.902320347224045e-10,
+        "anomaly_prob": 1.5529544317161026e-09,
+        "ensemble": 5.149582982255652e-10,
+        "weight": 5.400155734386347e-08,
+        "risk": 5.853567508484758e-08,
+        "low_confidence": 0.0,
+        "degraded": 0.0,
+        "accepted": 0.0,
+        "repair_applied": 0.0,
+        "escalate": 0.0,
+        "held_steps": 0.0
+      },
+      "weight_strict_violations": 0,
+      "risk_strict_violations": 0,
+      "weight_mean": 0.2733738861530522,
+      "weight_range": [
+        0.0,
+        1.0
+      ],
+      "risk_mean": 0.41266809665346615,
+      "risk_range": [
+        9.35762296884265e-14,
+        0.995011865856419
+      ],
+      "degrade_rate": 0.21888888888888888,
+      "estimate_gain_vs_ensemble_rmse": 2.3967960710467085e-10
+    },
+    {
+      "tag": "S2",
+      "name": "S2 强噪声",
+      "n": 1800,
+      "sim_seconds": 3.5,
+      "pass": true,
+      "max_abs_diff": {
+        "value": 4.086851634887978e-09,
+        "estimate": 6.559109533288421e-09,
+        "confidence": 3.237488221952134e-08,
+        "uncertainty": 7.805536217375675e-10,
+        "anomaly_prob": 2.990010461445536e-09,
+        "ensemble": 1.1735979965621368e-09,
+        "weight": 4.037144743507248e-08,
+        "risk": 7.76740047836455e-08,
+        "low_confidence": 0.0,
+        "degraded": 0.0,
+        "accepted": 0.0,
+        "repair_applied": 0.0,
+        "escalate": 0.0,
+        "held_steps": 0.0
+      },
+      "weight_strict_violations": 0,
+      "risk_strict_violations": 0,
+      "weight_mean": 0.18492054784563752,
+      "weight_range": [
+        0.0,
+        1.0
+      ],
+      "risk_mean": 0.48690361342847405,
+      "risk_range": [
+        9.35762296884265e-14,
+        0.999781951940514
+      ],
+      "degrade_rate": 0.37722222222222224,
+      "estimate_gain_vs_ensemble_rmse": 3.2864893324794224e-10
+    },
+    {
+      "tag": "S3",
+      "name": "S3 密集脉冲/EMI 突发",
+      "n": 1800,
+      "sim_seconds": 3.48,
+      "pass": true,
+      "max_abs_diff": {
+        "value": 3.8228503695947325e-09,
+        "estimate": 6.9730938800915965e-09,
+        "confidence": 6.980762390362827e-08,
+        "uncertainty": 1.4746443267876774e-09,
+        "anomaly_prob": 1.8858305472768677e-09,
+        "ensemble": 9.34339050573385e-10,
+        "weight": 7.617043584762229e-08,
+        "risk": 1.3585760855194806e-07,
+        "low_confidence": 0.0,
+        "degraded": 0.0,
+        "accepted": 0.0,
+        "repair_applied": 0.0,
+        "escalate": 0.0,
+        "held_steps": 0.0
+      },
+      "weight_strict_violations": 0,
+      "risk_strict_violations": 0,
+      "weight_mean": 0.22874917098669323,
+      "weight_range": [
+        0.0,
+        1.0
+      ],
+      "risk_mean": 0.5352441304324297,
+      "risk_range": [
+        9.35762296884265e-14,
+        0.996591436319183
+      ],
+      "degrade_rate": 0.45166666666666666,
+      "estimate_gain_vs_ensemble_rmse": 2.781604940906989e-10
+    },
+    {
+      "tag": "S4",
+      "name": "S4 漂移/卡涩/量化",
+      "n": 1800,
+      "sim_seconds": 3.46,
+      "pass": true,
+      "max_abs_diff": {
+        "value": 2.9930176115300355e-09,
+        "estimate": 2.9930176115300355e-09,
+        "confidence": 5.83511299279138e-08,
+        "uncertainty": 1.2818888468074663e-09,
+        "anomaly_prob": 1.0327663446663138e-09,
+        "ensemble": 5.934158719966831e-10,
+        "weight": 5.5844121965575866e-08,
+        "risk": 9.240356119155635e-08,
+        "low_confidence": 0.0,
+        "degraded": 0.0,
+        "accepted": 0.0,
+        "repair_applied": 0.0,
+        "escalate": 0.0,
+        "held_steps": 0.0
+      },
+      "weight_strict_violations": 0,
+      "risk_strict_violations": 0,
+      "weight_mean": 0.29637161484988006,
+      "weight_range": [
+        0.0,
+        1.0
+      ],
+      "risk_mean": 0.5954246569383079,
+      "risk_range": [
+        9.35762296884265e-14,
+        0.985627057062783
+      ],
+      "degrade_rate": 0.565,
+      "estimate_gain_vs_ensemble_rmse": 2.958721303197207e-10
+    },
+    {
+      "tag": "S5",
+      "name": "S5 工频类干扰",
+      "n": 1800,
+      "sim_seconds": 3.48,
+      "pass": true,
+      "max_abs_diff": {
+        "value": 2.0538583056506354e-09,
+        "estimate": 2.8083549930002505e-09,
+        "confidence": 7.153937658932463e-08,
+        "uncertainty": 1.5971225583374937e-09,
+        "anomaly_prob": 1.374303504331209e-09,
+        "ensemble": 7.205275265320665e-10,
+        "weight": 5.94564044664736e-08,
+        "risk": 1.0094243529934488e-07,
+        "low_confidence": 0.0,
+        "degraded": 0.0,
+        "accepted": 0.0,
+        "repair_applied": 0.0,
+        "escalate": 0.0,
+        "held_steps": 0.0
+      },
+      "weight_strict_violations": 0,
+      "risk_strict_violations": 0,
+      "weight_mean": 0.2827663191771338,
+      "weight_range": [
+        0.0,
+        1.0
+      ],
+      "risk_mean": 0.6083256179882929,
+      "risk_range": [
+        9.35762296884265e-14,
+        0.997956403392351
+      ],
+      "degrade_rate": 0.5855555555555556,
+      "estimate_gain_vs_ensemble_rmse": 2.8817214800961264e-10
+    },
+    {
+      "tag": "S6",
+      "name": "S6 未见过的复合极端工况",
+      "n": 1800,
+      "sim_seconds": 3.51,
+      "pass": true,
+      "max_abs_diff": {
+        "value": 2.9943963975043175e-09,
+        "estimate": 7.883563912791658e-09,
+        "confidence": 4.172333745167123e-08,
+        "uncertainty": 8.695889772147858e-10,
+        "anomaly_prob": 1.9854643484862322e-09,
+        "ensemble": 1.1547398592881564e-09,
+        "weight": 4.7169955656733986e-08,
+        "risk": 1.0717771925516928e-07,
+        "low_confidence": 0.0,
+        "degraded": 0.0,
+        "accepted": 0.0,
+        "repair_applied": 0.0,
+        "escalate": 0.0,
+        "held_steps": 0.0
+      },
+      "weight_strict_violations": 0,
+      "risk_strict_violations": 0,
+      "weight_mean": 0.1636540605476694,
+      "weight_range": [
+        0.0,
+        1.0
+      ],
+      "risk_mean": 0.5791005021525337,
+      "risk_range": [
+        9.35762296884265e-14,
+        0.998853098392451
+      ],
+      "degrade_rate": 0.5316666666666666,
+      "estimate_gain_vs_ensemble_rmse": 4.0716121090679166e-10
+    },
+    {
+      "tag": "P01",
+      "name": "PUR-1 nfd-1-cr C0_natural (test_s2_r13_nfd-1-cr_C0_natural.npz)",
+      "n": 1723,
+      "sim_seconds": 3.53,
+      "pass": true,
+      "max_abs_diff": {
+        "value": 2.1198957589341205e-09,
+        "estimate": 2.1198957589341205e-09,
+        "confidence": 2.8774569060807664e-08,
+        "uncertainty": 6.600290947469944e-10,
+        "anomaly_prob": 5.786152945663758e-10,
+        "ensemble": 4.128964947724967e-10,
+        "weight": 7.656210074258318e-08,
+        "risk": 1.7898911408575913e-08,
+        "low_confidence": 0.0,
+        "degraded": 0.0,
+        "accepted": 0.0,
+        "repair_applied": 0.0,
+        "escalate": 0.0,
+        "held_steps": 0.0
+      },
+      "weight_strict_violations": 0,
+      "risk_strict_violations": 0,
+      "weight_mean": 0.5616056466834466,
+      "weight_range": [
+        0.0,
+        1.0
+      ],
+      "risk_mean": 0.05167496404063175,
+      "risk_range": [
+        9.35762296884265e-14,
+        0.99894362417823
+      ],
+      "degrade_rate": 0.002901915264074289,
+      "estimate_gain_vs_ensemble_rmse": 1.8426173714268034e-10
+    },
+    {
+      "tag": "P02",
+      "name": "PUR-1 nfd-1-cps C0_natural (test_s2_r13_nfd-1-cps_C0_natural.npz)",
+      "n": 1723,
+      "sim_seconds": 3.55,
+      "pass": true,
+      "max_abs_diff": {
+        "value": 4.98405851529285e-10,
+        "estimate": 4.98405851529285e-10,
+        "confidence": 4.753940835433568e-08,
+        "uncertainty": 1.2028859037310768e-09,
+        "anomaly_prob": 2.230923917823091e-10,
+        "ensemble": 6.486562259544471e-10,
+        "weight": 8.765265796517596e-08,
+        "risk": 5.889223299998525e-09,
+        "low_confidence": 0.0,
+        "degraded": 0.0,
+        "accepted": 0.0,
+        "repair_applied": 0.0,
+        "escalate": 0.0,
+        "held_steps": 0.0
+      },
+      "weight_strict_violations": 0,
+      "risk_strict_violations": 0,
+      "weight_mean": 0.991531378450756,
+      "weight_range": [
+        0.280785797197925,
+        1.0
+      ],
+      "risk_mean": 0.0008054323447403615,
+      "risk_range": [
+        9.35762296884265e-14,
+        0.940201357441337
+      ],
+      "degrade_rate": 0.0005803830528148578,
+      "estimate_gain_vs_ensemble_rmse": 1.1121483431097617e-10
+    },
+    {
+      "tag": "P03",
+      "name": "PUR-1 nfd-1-cr C2_white_0.03 (test_s2_r13_nfd-1-cr_C2_white_0.03.npz)",
+      "n": 1723,
+      "sim_seconds": 3.45,
+      "pass": true,
+      "max_abs_diff": {
+        "value": 2.1199015320938486e-09,
+        "estimate": 2.1199015320938486e-09,
+        "confidence": 3.275704618665998e-08,
+        "uncertainty": 6.884386481026405e-10,
+        "anomaly_prob": 1.372326322024442e-09,
+        "ensemble": 4.0548520097161145e-10,
+        "weight": 6.036435995504519e-08,
+        "risk": 3.511280688428542e-08,
+        "low_confidence": 0.0,
+        "degraded": 0.0,
+        "accepted": 0.0,
+        "repair_applied": 0.0,
+        "escalate": 0.0,
+        "held_steps": 0.0
+      },
+      "weight_strict_violations": 0,
+      "risk_strict_violations": 0,
+      "weight_mean": 0.13477784683717062,
+      "weight_range": [
+        0.0,
+        1.0
+      ],
+      "risk_mean": 0.1915667831765569,
+      "risk_range": [
+        9.35762296884265e-14,
+        0.924694966167867
+      ],
+      "degrade_rate": 0.04526987811955891,
+      "estimate_gain_vs_ensemble_rmse": 1.7830938623643792e-10
+    },
+    {
+      "tag": "P04",
+      "name": "PUR-1 rr-position C2_white_0.03 (test_s2_r13_rr-position_C2_white_0.03.npz)",
+      "n": 1723,
+      "sim_seconds": 3.5,
+      "pass": true,
+      "max_abs_diff": {
+        "value": 2.534315535207554e-09,
+        "estimate": 6.74614786255745e-09,
+        "confidence": 3.5146426102805606e-08,
+        "uncertainty": 4.3362349128051036e-10,
+        "anomaly_prob": 8.575221227546947e-10,
+        "ensemble": 8.333515821856707e-10,
+        "weight": 4.5284858118596616e-08,
+        "risk": 3.9849803123992444e-08,
+        "low_confidence": 0.0,
+        "degraded": 0.0,
+        "accepted": 0.0,
+        "repair_applied": 0.0,
+        "escalate": 0.0,
+        "held_steps": 0.0
+      },
+      "weight_strict_violations": 0,
+      "risk_strict_violations": 0,
+      "weight_mean": 0.04242798519812539,
+      "weight_range": [
+        0.0,
+        1.0
+      ],
+      "risk_mean": 0.07438751118817162,
+      "risk_range": [
+        9.35762296884265e-14,
+        0.999895060803874
+      ],
+      "degrade_rate": 0.013348810214741729,
+      "estimate_gain_vs_ensemble_rmse": 1.0667725456187099e-10
+    },
+    {
+      "tag": "P05",
+      "name": "PUR-1 nfd-1-cr C4_colored_spike (test_s2_r13_nfd-1-cr_C4_colored_spike.npz)",
+      "n": 1723,
+      "sim_seconds": 3.44,
+      "pass": true,
+      "max_abs_diff": {
+        "value": 1.8346369319577338e-09,
+        "estimate": 1.8346369319577338e-09,
+        "confidence": 3.518607027963583e-08,
+        "uncertainty": 7.10177920811017e-10,
+        "anomaly_prob": 2.0570912334649805e-09,
+        "ensemble": 5.71763025813965e-10,
+        "weight": 3.9469090773458504e-08,
+        "risk": 4.487636368066816e-08,
+        "low_confidence": 0.0,
+        "degraded": 0.0,
+        "accepted": 0.0,
+        "repair_applied": 0.0,
+        "escalate": 0.0,
+        "held_steps": 0.0
+      },
+      "weight_strict_violations": 0,
+      "risk_strict_violations": 0,
+      "weight_mean": 0.2025072165947861,
+      "weight_range": [
+        0.0,
+        1.0
+      ],
+      "risk_mean": 0.209536356425084,
+      "risk_range": [
+        9.35762296884265e-14,
+        0.986083468924286
+      ],
+      "degrade_rate": 0.028438769587928032,
+      "estimate_gain_vs_ensemble_rmse": 1.7184496298664517e-10
+    },
+    {
+      "tag": "P06",
+      "name": "PUR-1 nfd-1-cps C4_colored_spike (test_s2_r13_nfd-1-cps_C4_colored_spike.npz)",
+      "n": 1723,
+      "sim_seconds": 3.46,
+      "pass": true,
+      "max_abs_diff": {
+        "value": 4.3818908970066905e-09,
+        "estimate": 5.941387715147073e-09,
+        "confidence": 5.593313073815054e-08,
+        "uncertainty": 1.1432887700793537e-09,
+        "anomaly_prob": 1.6432484539752323e-09,
+        "ensemble": 3.9193821799177186e-10,
+        "weight": 6.868923638214675e-08,
+        "risk": 6.67152330047216e-08,
+        "low_confidence": 0.0,
+        "degraded": 0.0,
+        "accepted": 0.0,
+        "repair_applied": 0.0,
+        "escalate": 0.0,
+        "held_steps": 0.0
+      },
+      "weight_strict_violations": 0,
+      "risk_strict_violations": 0,
+      "weight_mean": 0.09529572036138594,
+      "weight_range": [
+        0.0,
+        1.0
+      ],
+      "risk_mean": 0.09894596683121205,
+      "risk_range": [
+        9.35762296884265e-14,
+        0.967384581587258
+      ],
+      "degrade_rate": 0.006964596633778294,
+      "estimate_gain_vs_ensemble_rmse": 1.34977448243893e-10
+    },
+    {
+      "tag": "P07",
+      "name": "PUR-1 nfd-1-cr C6_drift_bias_quant (test_s2_r13_nfd-1-cr_C6_drift_bias_quant.npz)",
+      "n": 1723,
+      "sim_seconds": 3.46,
+      "pass": true,
+      "max_abs_diff": {
+        "value": 2.1131881589031565e-07,
+        "estimate": 2.1131881589031565e-07,
+        "confidence": 5.642014728191036e-06,
+        "uncertainty": 7.158657542270797e-08,
+        "anomaly_prob": 4.928434933423875e-08,
+        "ensemble": 3.5970772638282966e-08,
+        "weight": 8.596668095081899e-06,
+        "risk": 4.3016909444804075e-06,
+        "low_confidence": 0.0,
+        "degraded": 0.0,
+        "accepted": 0.0,
+        "repair_applied": 0.0,
+        "escalate": 0.0,
+        "held_steps": 0.0
+      },
+      "weight_strict_violations": 0,
+      "risk_strict_violations": 0,
+      "weight_mean": 0.20234105372959293,
+      "weight_range": [
+        0.0,
+        1.0
+      ],
+      "risk_mean": 0.16662400940983849,
+      "risk_range": [
+        9.35762296884265e-14,
+        0.951893220379723
+      ],
+      "degrade_rate": 0.020313406848520024,
+      "estimate_gain_vs_ensemble_rmse": 5.698974392601109e-09
+    },
+    {
+      "tag": "P08",
+      "name": "PUR-1 rr-position C6_drift_bias_quant (test_s2_r13_rr-position_C6_drift_bias_quant.npz)",
+      "n": 1723,
+      "sim_seconds": 3.51,
+      "pass": true,
+      "max_abs_diff": {
+        "value": 3.461774051444211e-09,
+        "estimate": 2.061550852250349e-08,
+        "confidence": 4.730805214236966e-08,
+        "uncertainty": 1.1412806238259021e-09,
+        "anomaly_prob": 5.337190411847104e-10,
+        "ensemble": 7.97990729051179e-10,
+        "weight": 9.876383615103901e-08,
+        "risk": 1.1506817804152192e-07,
+        "low_confidence": 0.0,
+        "degraded": 0.0,
+        "accepted": 0.0,
+        "repair_applied": 0.0,
+        "escalate": 0.0,
+        "held_steps": 0.0
+      },
+      "weight_strict_violations": 0,
+      "risk_strict_violations": 0,
+      "weight_mean": 0.1509941471201534,
+      "weight_range": [
+        0.0,
+        1.0
+      ],
+      "risk_mean": 0.11928876049153445,
+      "risk_range": [
+        9.35762296884265e-14,
+        0.999856398916991
+      ],
+      "degrade_rate": 0.012768427161926872,
+      "estimate_gain_vs_ensemble_rmse": 9.520992759973153e-11
+    },
+    {
+      "tag": "P09",
+      "name": "PUR-1 nfd-1-cr C7_composite_severe (test_s2_r13_nfd-1-cr_C7_composite_severe.npz)",
+      "n": 1723,
+      "sim_seconds": 3.5,
+      "pass": true,
+      "max_abs_diff": {
+        "value": 4.061530278764991e-09,
+        "estimate": 9.357114083563545e-09,
+        "confidence": 3.842190909875143e-08,
+        "uncertainty": 6.903820449349896e-10,
+        "anomaly_prob": 1.8394337719662701e-09,
+        "ensemble": 7.350891007007476e-10,
+        "weight": 3.8600475371630694e-08,
+        "risk": 7.355552311683056e-08,
+        "low_confidence": 0.0,
+        "degraded": 0.0,
+        "accepted": 0.0,
+        "repair_applied": 0.0,
+        "escalate": 0.0,
+        "held_steps": 0.0
+      },
+      "weight_strict_violations": 0,
+      "risk_strict_violations": 0,
+      "weight_mean": 0.1158473797582188,
+      "weight_range": [
+        0.0,
+        1.0
+      ],
+      "risk_mean": 0.3819068239534842,
+      "risk_range": [
+        9.35762296884265e-14,
+        0.99641010735691
+      ],
+      "degrade_rate": 0.2518862449216483,
+      "estimate_gain_vs_ensemble_rmse": 1.9870899340463128e-10
+    },
+    {
+      "tag": "P10",
+      "name": "PUR-1 nfd-1-cps C7_composite_severe (test_s2_r13_nfd-1-cps_C7_composite_severe.npz)",
+      "n": 1723,
+      "sim_seconds": 3.55,
+      "pass": true,
+      "max_abs_diff": {
+        "value": 5.280594423534568e-09,
+        "estimate": 8.91888636556093e-09,
+        "confidence": 6.569189736627123e-08,
+        "uncertainty": 1.3309097634736644e-09,
+        "anomaly_prob": 1.3109070495787023e-09,
+        "ensemble": 4.873974002173043e-10,
+        "weight": 4.887111575146985e-08,
+        "risk": 7.291672832199225e-08,
+        "low_confidence": 0.0,
+        "degraded": 0.0,
+        "accepted": 0.0,
+        "repair_applied": 0.0,
+        "escalate": 0.0,
+        "held_steps": 0.0
+      },
+      "weight_strict_violations": 0,
+      "risk_strict_violations": 0,
+      "weight_mean": 0.04368624685058329,
+      "weight_range": [
+        0.0,
+        1.0
+      ],
+      "risk_mean": 0.21396684173409697,
+      "risk_range": [
+        9.35762296884265e-14,
+        0.999862110080481
+      ],
+      "degrade_rate": 0.0673244341265235,
+      "estimate_gain_vs_ensemble_rmse": 1.6254624552274728e-10
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "seed": 0,
+  "tau": 0.02,
+  "features": [
+    "sigma",
+    "log_sigma",
+    "sigma_rel",
+    "sigma_mean64",
+    "p_anom",
+    "repair",
+    "nu",
+    "d_est",
+    "abs_innov",
+    "abs_innov_net",
+    "sigma_x_nu",
+    "d_est_rel",
+    "w_shrink",
+    "sigma_over_nu"
+  ],
+  "protocol": "v3: 4 fit runs / 4 conformal runs",
+  "fit_runs": [
+    1,
+    4,
+    6,
+    7
+  ],
+  "conformal_runs": [
+    2,
+    3,
+    5,
+    8
+  ],
+  "shrinkage": {
+    "theta": [
+      -0.09508604450402708,
+      -0.19517679306396393,
+      0.0861845061245755,
+      0.4160416230006075,
+      0.5487905245826618,
+      0.08261341470347999,
+      -0.03743810603057703,
+      0.003946440051605377
+    ],
+    "lam": 0.001,
+    "features": [
+      "intercept",
+      "log_nu",
+      "log_sigma",
+      "sigma_over_nu",
+      "p_anom",
+      "repair",
+      "abs_innov_over_nu",
+      "log_abs_innov"
+    ]
+  },
+  "lin_a": 1.8435261826825404,
+  "lin_b": 0.0016919093421982347,
+  "theta_flag_v1": 0.010047943890094757,
+  "theta_safe_v1": 0.014298520237207402,
+  "theta_safe_v2": 0.6111879151125759,
+  "theta_flag_v2": 0.3008603009400803,
+  "theta_safe_strict": 0.28836261447661,
+  "theta_flag_strict": 0.09297882983675128,
+  "strict_cal_cov": 0.7865041813380281,
+  "strict_cal_risk": 0.04727594930805731,
+  "theta_safe_lr": 0.1364095740020275,
+  "lr_cal_cov": 0.6699952318075117,
+  "lr_cal_risk": 0.04802441594700754,
+  "conformal_c0": 0.002,
+  "conformal_q_norm": {
+    "0.1": 3.4609986099604986,
+    "0.05": 4.830653419807104,
+    "0.01": 9.140570152692971
+  },
+  "conformal_q_abs": {
+    "0.1": 0.027127474546432495,
+    "0.05": 0.04326509768079018,
+    "0.01": 0.1013213525267409
+  },
+  "n_fit_samples": 109056,
+  "n_conformal_scores": 109056
+}

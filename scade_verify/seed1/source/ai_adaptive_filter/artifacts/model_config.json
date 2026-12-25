@@ -1,0 +1,37 @@
+[
+  {
+    "conv_ch": 24,
+    "lstm_hidden": 32,
+    "k1": 7,
+    "k2": 5,
+    "dropout": 0.05
+  },
+  {
+    "conv_ch": 24,
+    "lstm_hidden": 32,
+    "k1": 7,
+    "k2": 5,
+    "dropout": 0.05
+  },
+  {
+    "conv_ch": 24,
+    "lstm_hidden": 32,
+    "k1": 7,
+    "k2": 5,
+    "dropout": 0.05
+  },
+  {
+    "conv_ch": 24,
+    "lstm_hidden": 32,
+    "k1": 7,
+    "k2": 5,
+    "dropout": 0.05
+  },
+  {
+    "conv_ch": 24,
+    "lstm_hidden": 32,
+    "k1": 7,
+    "k2": 5,
+    "dropout": 0.05
+  }
+]

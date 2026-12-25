@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+
+# third-party raw data (download separately, see data/README.md)
+data/raw/*.csv
+
+# regenerable caches and large SCADE dumps
+results/cache/
+results/cache_npp/
+results/v3_cache/
+results/scade_full/
+results/scade_full_fp/
+results/scade_full_test15.csv
+results/test_now.csv
+results/_scade_timing*/
+results/scade_verify_v1/
+results/scade_metrics_v1.json
+results/scade_metrics_v2.json
+
+# ANSYS SCADE generated artefacts and local logs (not redistributable)
+scade_verify/*/AIFilter_SCADE2020/Simulation/
+scade_verify/*/AIFilter_SCADE2020/results*/
+scade_verify/*/AIFilter_SCADE2020/scenarios*/
+*.dll
+*.exe
+*.o
+*.obj
+*.log
+*.cgcs
+
+# local output folders of the manuscript builders
+output/
