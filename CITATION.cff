@@ -20,11 +20,13 @@ license: MIT
 version: 1.0.0
 date-released: "2026-12-25"
 repository-code: "https://github.com/cq1528/AIFilter-OLM"
-# Uncomment and fill in once Zenodo has minted the DOI for release v1.0.0:
-# identifiers:
-#   - type: doi
-#     value: "10.5281/zenodo.XXXXXXX"
-#     description: "Archived release v1.0.0"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25629872"
+    description: "Archived release v1.0.0 (version DOI)"
+  - type: doi
+    value: "10.5281/zenodo.25629871"
+    description: "Concept DOI (all versions)"
 keywords:
   - nuclear instrument channel
   - online monitoring

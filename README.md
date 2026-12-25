@@ -1,5 +1,8 @@
 # AIFilter-OLM
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25629872.svg)](https://doi.org/10.5281/zenodo.25629872)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **Non-Safety Online-Aid AI Adaptive Filtering for Nuclear Instrument Channels:
 Calibration Risk, Fallback Gating and SCADE Implementation**
 
@@ -270,12 +273,18 @@ itself has two variants in the paper: **v1** (sigma-based gate) and **v2**
 
 ## 9. Citation
 
-If you use this repository, please cite the archived release (Zenodo DOI) and
-the companion manuscript:
+If you use this repository, please cite the archived release and the
+companion manuscript (once published):
 
 ```
-TODO: authors, title, journal (2026), and the Zenodo DOI of release v1.0.0
+Gong, C. (2026). AIFilter-OLM: Non-Safety Online-Aid AI Adaptive Filtering for
+Nuclear Instrument Channels - Calibration Risk, Fallback Gating and SCADE
+Implementation (v1.0.0) [Computer software]. Zenodo.
+https://doi.org/10.5281/zenodo.25629872
 ```
 
-Machine-readable metadata are in `CITATION.cff` and `.zenodo.json` (replace the
-placeholder author list before the first release).
+- Version DOI (v1.0.0): `10.5281/zenodo.25629872`
+- Concept DOI (all versions): `10.5281/zenodo.25629871`
+- Repository: <https://github.com/cq1528/AIFilter-OLM>
+
+Machine-readable metadata are in `CITATION.cff` and `.zenodo.json`.
