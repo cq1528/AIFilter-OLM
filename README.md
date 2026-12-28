@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Non-Safety Online-Aid AI Adaptive Filtering for Nuclear Instrument Channels:
-Calibration Risk, Fallback Gating and SCADE Implementation**
+Calibrated Risk, Fallback Gating and SCADE Implementation**
 
 This repository contains the code, model weights, evaluation scripts and summary
 results behind the manuscript of the same title. It implements a **non-safety
