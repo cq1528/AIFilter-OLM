@@ -5,7 +5,7 @@ message: >-
 type: software
 title: >-
   AIFilter-OLM: Non-Safety Online-Aid AI Adaptive Filtering for Nuclear
-  Instrument Channels - Calibration Risk, Fallback Gating and SCADE
+  Instrument Channels - Calibrated Risk, Fallback Gating and SCADE
   Implementation
 abstract: >-
   Code, model weights, evaluation scripts and summary results for a non-safety
@@ -15,7 +15,7 @@ abstract: >-
   a risk-driven accept/hold/fallback gate, with a SCADE 2020 R2 dataflow model
   verified at full precision on 48/48 cases and 576 test blocks.
 authors:
-  - name: "CongQuan Gong"
+  - name: " Gong，CongQuan"
 license: MIT
 version: 1.0.0
 date-released: "2026-12-25"
