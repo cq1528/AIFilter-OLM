@@ -2,25 +2,57 @@
 
 ## 1. PUR-1 benchmark data (third-party, not redistributed)
 
-The PUR-1 experiments use the public **Purdue Reactor Integrated Machine
-Learning (PRIMaL) Dataset, v1.0** (Richards, Dahm, Vasili et al., Zenodo,
-2026):
+The PUR-1 experiments use the public normalized PRIMaL CSV file
+`real_dataset_normalized.csv`, which is hosted directly in the companion
+GitHub repository of Dahm et al.:
 
-- DOI: [10.5281/zenodo.20496459](https://doi.org/10.5281/zenodo.20496459)
-- File used by this repository: `real_dataset_normalized.csv`
-  (14.3 MB, SHA-256 `b8c7dbf46d1ba25fd5b806cb471660d7c99c980d5a1213c452574b2636c56046`)
+- Direct source repository: <https://github.com/zachdahm/Nuclear-data-TS-forecasting>
+- Direct raw file URL:
+  <https://raw.githubusercontent.com/zachdahm/Nuclear-data-TS-forecasting/main/real_dataset_normalized.csv>
+- File size and checksum: 14,300,553 bytes (14.3 MB), SHA-256
+  `b8c7dbf46d1ba25fd5b806cb471660d7c99c980d5a1213c452574b2636c56046`
 - Header: `index,nfd-1-cps,nfd-1-cr,rr-active-state,rr-position,ss1-active-state,ss1-position,ss2-active-state,ss2-position`
 - 200,000 rows, 39 run segments marked by restarts of the `index` column.
 
-Download it from the Zenodo record above and place it at:
+**Important distinction between the two data records.** The companion Zenodo
+record of the **Purdue Reactor Integrated Machine Learning (PRIMaL) Dataset,
+v1.0** (Richards, Dahm, Vasili et al., 2026, DOI
+[10.5281/zenodo.20496459](https://doi.org/10.5281/zenodo.20496459)) distributes
+`PRIMaL_22.zip` (22 parameters, >1 million points). It does **not** contain
+`real_dataset_normalized.csv`. The file used by our code is the
+`real_dataset_normalized.csv` file in the GitHub repository listed above.
+
+Download the raw CSV directly (in Windows PowerShell use `curl.exe` instead of
+`curl` to bypass the PowerShell alias) and place it at:
+
+```bash
+mkdir -p data/raw
+curl -L "https://raw.githubusercontent.com/zachdahm/Nuclear-data-TS-forecasting/main/real_dataset_normalized.csv" -o data/raw/real_dataset_normalized.csv
+```
+
+Expected location on disk:
 
 ```
 data/raw/real_dataset_normalized.csv
 ```
 
-No other file of the PRIMaL archive is read by the code. The dataset is not
-included in this repository because it has its own DOI and license; please
-cite the original record when using it.
+Verify the downloaded file (SHA-256):
+
+```bash
+python -c "import hashlib; p='data/raw/real_dataset_normalized.csv'; print(hashlib.sha256(open(p,'rb').read()).hexdigest())"
+```
+
+If you download via browser or `curl`/`curl.exe`, the original CRLF line
+endings are kept and the SHA-256 above matches exactly. If you clone Dahm's
+repository on Windows with Git CRLF conversion enabled, line endings may be
+converted to LF (changing the byte checksum while keeping identical numeric
+values); re-downloading the raw file with `curl` restores the exact bytes.
+
+No other file of the PRIMaL data records is read by the code. The dataset is
+not included in this repository because it is third-party data with its own
+terms; please cite Richards, Dahm, Vasili et al. (PRIMaL, DOI
+10.5281/zenodo.20496459, and the NPIC & HMIT 2025 technical validation paper)
+when using it.
 
 **Sampling rate.** The released CSV has only a row index and no timestamp
 column. As stated in the manuscript, all second-based quantities assume 10 Hz

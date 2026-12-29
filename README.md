@@ -79,7 +79,7 @@ AIFilter-OLM/
 
 | Not included | Why | How to get / regenerate |
 |---|---|---|
-| `data/raw/real_dataset_normalized.csv` (PRIMaL v1.0) | third-party dataset with its own DOI and license | download from Zenodo DOI [10.5281/zenodo.20496459](https://doi.org/10.5281/zenodo.20496459) (see `data/README.md`) |
+| `data/raw/real_dataset_normalized.csv` (PRIMaL CSV) | third-party dataset file; not redistributed here | download `real_dataset_normalized.csv` directly from Dahm et al.'s GitHub repository [Nuclear-data-TS-forecasting](https://github.com/zachdahm/Nuclear-data-TS-forecasting) (see Section 3 and `data/README.md`). Note: Zenodo DOI [10.5281/zenodo.20496459](https://doi.org/10.5281/zenodo.20496459) distributes `PRIMaL_22.zip`, not this CSV. |
 | `results/cache*`, `results/v3_cache` | regenerable per-block caches (about 100 MB of `.npz`) | rerun the `run_*.py` and `calibrate_*.py` stages below |
 | `results/scade_full*` | 576-block SCADE simulation dumps (about 615 MB) | rerun `code/verify_scade_full.py` with SCADE 2020 R2 |
 | `scade_verify/*/AIFilter_SCADE2020/Simulation/`, `*.dll`, `*.exe`, `*.o` | ANSYS SCADE KCG generated code and runtime wrappers; redistribution is governed by the ANSYS license | regenerate from `AIFilter.scade` with SCADE 2020 R2 (`tools/build_scade.py`) |
@@ -108,10 +108,26 @@ required.
 
 ## 3. Data setup
 
-1. Download the PRIMaL v1.0 normalized dataset (Richards, Dahm, Vasili et al.,
-   Zenodo, 2026, DOI 10.5281/zenodo.20496459).
+1. Download `real_dataset_normalized.csv` directly from Dahm et al.'s companion
+   GitHub repository (`https://github.com/zachdahm/Nuclear-data-TS-forecasting`),
+   associated with the PRIMaL v1.0 dataset (Richards, Dahm, Vasili et al., Zenodo,
+   2026, DOI 10.5281/zenodo.20496459). Note that this Zenodo record distributes
+   `PRIMaL_22.zip`, whereas the code reads `real_dataset_normalized.csv`.
 2. Place `real_dataset_normalized.csv` at `data/raw/real_dataset_normalized.csv`.
-   No other file from the dataset is read by the code.
+   No other file from the dataset is read by the code. From the repository root
+   you can download it (use `curl.exe` instead of `curl` in Windows PowerShell)
+   and verify the checksum:
+
+   ```bash
+   mkdir -p data/raw
+   curl -L "https://raw.githubusercontent.com/zachdahm/Nuclear-data-TS-forecasting/main/real_dataset_normalized.csv" -o data/raw/real_dataset_normalized.csv
+   python -c "import hashlib; p='data/raw/real_dataset_normalized.csv'; print(len(open(p,'rb').read()), hashlib.sha256(open(p,'rb').read()).hexdigest())"
+   ```
+
+   Expected output: size `14300553` and SHA-256
+   `b8c7dbf46d1ba25fd5b806cb471660d7c99c980d5a1213c452574b2636c56046`.
+   Download the raw file directly via HTTP rather than a Git checkout that may
+   convert CRLF line endings to LF, so this exact checksum is preserved.
 3. The released CSV contains only a row index (the 200,000 samples are one
    continuous record with an index marking run restarts, 39 runs) and no
    timestamp column; as in the manuscript, all second-based quantities assume
@@ -265,8 +281,11 @@ itself has two variants in the paper: **v1** (sigma-based gate) and **v2**
 
 - Code, model weights, simulator data and summary results in this repository
   are released under the MIT License (see `LICENSE`).
-- The PRIMaL dataset is **not** redistributed here; it is available from its
-  original Zenodo record (DOI 10.5281/zenodo.20496459) under its own terms.
+- The PRIMaL `real_dataset_normalized.csv` file used here is **not** redistributed
+  in this repository; it is available from Dahm et al.'s GitHub repository
+  (<https://github.com/zachdahm/Nuclear-data-TS-forecasting>) under its own terms.
+  The associated PRIMaL v1.0 Zenodo record (DOI 10.5281/zenodo.20496459)
+  distributes the full 22-parameter `PRIMaL_22.zip` archive.
 - ANSYS SCADE generated code and runtime files are **not** redistributed; the
   `.scade` project is provided for inspection and regeneration with a licensed
   SCADE installation.
@@ -278,7 +297,7 @@ companion manuscript (once published):
 
 ```
 Gong, C. (2026). AIFilter-OLM: Non-Safety Online-Aid AI Adaptive Filtering for
-Nuclear Instrument Channels - Calibration Risk, Fallback Gating and SCADE
+Nuclear Instrument Channels - Calibrated Risk, Fallback Gating and SCADE
 Implementation (v1.0.0) [Computer software]. Zenodo.
 https://doi.org/10.5281/zenodo.25629872
 ```
