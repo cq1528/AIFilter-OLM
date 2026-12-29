@@ -1,5 +1,5 @@
 {
-  "title": "AIFilter-OLM: Non-Safety Online-Aid AI Adaptive Filtering for Nuclear Instrument Channels - Calibration Risk, Fallback Gating and SCADE Implementation",
+  "title": "AIFilter-OLM: Non-Safety Online-Aid AI Adaptive Filtering for Nuclear Instrument Channels - Calibrated Risk, Fallback Gating and SCADE Implementation",
   "upload_type": "software",
   "description": "Code, model weights, evaluation scripts and summary results for a non-safety online-aid uncertainty-aware adaptive filter for nuclear instrument channels: a five-member causal CNN-LSTM ensemble, closed-form noise-adaptive shrinkage, a calibrated bad-point risk score, split/block/weighted/streaming conformal intervals, a risk-driven accept/hold/fallback gate, and a SCADE 2020 R2 dataflow model verified at full precision against a NumPy float64 reference on 48/48 pointwise cases and 576 test blocks with zero gate-flag disagreements. The SCADE part demonstrates model-driven implementation feasibility only and is not a safety-grade qualification. PRIMaL data are not redistributed and must be obtained from DOI 10.5281/zenodo.20496459; ANSYS SCADE generated code is not redistributed.",
   "license": "MIT",
@@ -15,7 +15,7 @@
   ],
   "creators": [
     {
-      "name": "CongQuan Gong"
+      "name": " Gong，CongQuan"
     }
   ],
   "related_identifiers": [
